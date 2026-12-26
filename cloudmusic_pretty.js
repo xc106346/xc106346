@@ -1,0 +1,1601 @@
+/*!
+ * @name [兔]网易云音乐
+ * @description [兔]网易云音乐
+ * @version v1.0.2
+ * @author codex
+ * @key csp_netease_tu
+ */
+
+var _0xodo = 'jsjiami.com.v7';
+const _0x334d0c = _0x205c;
+(function(_0x49cc77, _0x19a181, _0x26a0db, _0x36559e, _0x48a9b7, _0x7fdf2, _0x1c193d) {
+    return _0x49cc77 = _0x49cc77 >> 0x4, _0x7fdf2 = 'hs', _0x1c193d = 'hs',
+        function(_0x2da410, _0x33c06a, _0xb29f81, _0x384acb, _0x12b3a5) {
+            const _0xb3edd4 = _0x205c;
+            _0x384acb = 'tfi', _0x7fdf2 = _0x384acb + _0x7fdf2, _0x12b3a5 = 'up', _0x1c193d += _0x12b3a5, _0x7fdf2 = _0xb29f81(_0x7fdf2), _0x1c193d = _0xb29f81(_0x1c193d), _0xb29f81 = 0x0;
+            const _0x560718 = _0x2da410();
+            while (!![] && --_0x36559e + _0x33c06a) {
+                try {
+                    _0x384acb = parseInt(_0xb3edd4(0x323, 'uQ4f')) / 0x1 + -parseInt(_0xb3edd4(0x2dd, 'E^mi')) / 0x2 * (-parseInt(_0xb3edd4(0x270, 'w#bz')) / 0x3) + -parseInt(_0xb3edd4(0x1fe, '3CM8')) / 0x4 * (-parseInt(_0xb3edd4(0x376, '3CM8')) / 0x5) + -parseInt(_0xb3edd4(0x23d, '^Gk7')) / 0x6 * (-parseInt(_0xb3edd4(0x2cd, 'wQSI')) / 0x7) + parseInt(_0xb3edd4(0x1ed, '9X0U')) / 0x8 * (parseInt(_0xb3edd4(0x39c, '9X0U')) / 0x9) + -parseInt(_0xb3edd4(0x22a, 'cw35')) / 0xa * (parseInt(_0xb3edd4(0x308, 'VYDp')) / 0xb) + -parseInt(_0xb3edd4(0x1e5, 'CDoN')) / 0xc;
+                } catch (_0x270b83) {
+                    _0x384acb = _0xb29f81;
+                } finally {
+                    _0x12b3a5 = _0x560718[_0x7fdf2]();
+                    if (_0x49cc77 <= _0x36559e) _0xb29f81 ? _0x48a9b7 ? _0x384acb = _0x12b3a5 : _0x48a9b7 = _0x12b3a5 : _0xb29f81 = _0x12b3a5;
+                    else {
+                        if (_0xb29f81 == _0x48a9b7['replace'](/[BrdpTLYRNWhFUxwXOgVECJ=]/g, '')) {
+                            if (_0x384acb === _0x33c06a) {
+                                _0x560718['un' + _0x7fdf2](_0x12b3a5);
+                                break;
+                            }
+                            _0x560718[_0x1c193d](_0x12b3a5);
+                        }
+                    }
+                }
+            }
+        }(_0x26a0db, _0x19a181, function(_0x2ade3c, _0xbe8b52, _0x241423, _0x41c718, _0x203a2f, _0x27eb11, _0x347b2d) {
+            return _0xbe8b52 = '\x73\x70\x6c\x69\x74', _0x2ade3c = arguments[0x0], _0x2ade3c = _0x2ade3c[_0xbe8b52](''), _0x241423 = '\x72\x65\x76\x65\x72\x73\x65', _0x2ade3c = _0x2ade3c[_0x241423]('\x76'), _0x41c718 = '\x6a\x6f\x69\x6e', (0x8b6d7e, _0x2ade3c[_0x41c718](''));
+        });
+}(0xc30, 0xb994f, _0x5787, 0xc5), _0x5787) && (_0xodo = 0xc5);
+const $config = ((() => {
+        const _0x2c772e = _0x205c,
+            _0x4480ee = {
+                'whKnM': function(_0xf0a42d, _0x551fcc) {
+                    return _0xf0a42d ?? _0x551fcc;
+                },
+                'YYWSd': function(_0x3a0742, _0x4bdf9a, _0x596436) {
+                    return _0x3a0742(_0x4bdf9a, _0x596436);
+                },
+                'ofTVI': _0x2c772e(0x290, '[Zz1'),
+                'rwclN': _0x2c772e(0x2b3, '8orA'),
+                'vzjJn': function(_0x354fa6, _0x1bda7d) {
+                    return _0x354fa6 === _0x1bda7d;
+                },
+                'JyiNE': 'eUNwm',
+                'dlHKQ': function(_0x122709, _0x5f0189) {
+                    return _0x122709(_0x5f0189);
+                },
+                'IKgSG': 'NqSZc'
+            };
+        try {
+            return _0x4480ee[_0x2c772e(0x216, '*IU8')](_0x4480ee['JyiNE'], _0x4480ee[_0x2c772e(0x379, '*lUf')]) ? _0x4480ee[_0x2c772e(0x27d, 'rO$D')](argsify, $config_str) ?? {} : ('' + _0x4480ee['whKnM'](_0x43dc3f, ''))[_0x2c772e(0x243, 'bHQR')]()[_0x2c772e(0x22c, 'VYDp')](/[（(][^)）]*[)）]/g, '')['replace'](/[【\[][^】\]]*[】\]]/g, '')['replace'](/[\s\-_·・.,'"‘’“”|/&+]/g, '');
+        } catch (_0x2d0517) {
+            if (_0x4480ee['vzjJn'](_0x2c772e(0x204, '9Y9T'), _0x4480ee[_0x2c772e(0x2e4, '*lUf')])) {
+                const _0x5232 = {
+                        'sghlE': _0x2c772e(0x34a, '*IU8'),
+                        'DONZc': function(_0x132174, _0xe0fbe2, _0x2a9873) {
+                            return _0x4480ee['YYWSd'](_0x132174, _0xe0fbe2, _0x2a9873);
+                        },
+                        'PqTKj': _0x4480ee[_0x2c772e(0x388, 'uOS0')]
+                    },
+                    _0x4fd376 = '' + _0x4480ee[_0x2c772e(0x329, 'VYDp')](_0x2e8d9f, ''),
+                    _0x14a353 = [];
+                return _0x4fd376['split'](_0x4480ee[_0x2c772e(0x2ff, '4#mE')])[_0x2c772e(0x3bd, 'ziEG')](0x1)[_0x2c772e(0x390, 'w#bz')](_0x203d4b => {
+                    const _0x917362 = _0x2c772e,
+                        _0x16a2e8 = _0x203d4b['match'](/'DC_TARGETID':'(\d+)'/);
+                    if (!_0x16a2e8) return;
+                    const _0x3b7d70 = _0x203d4b[_0x917362(0x31a, 'Ziis')](/'DURATION':'(\d+)'/);
+                    _0x14a353[_0x917362(0x2f1, 'bHQR')]({
+                        'rid': _0x16a2e8[0x1],
+                        'name': _0x1a1b9c(_0x203d4b, _0x5232['sghlE']) || _0x5232[_0x917362(0x394, '00]y')](_0x532e26, _0x203d4b, 'NAME'),
+                        'artist': _0x5232[_0x917362(0x3c1, '7dS1')](_0x3964d0, _0x203d4b, _0x5232[_0x917362(0x386, '@0(9')]),
+                        'duration': _0x3b7d70 ? _0x46ba7b(_0x3b7d70[0x1]) : 0x0
+                    });
+                }), _0x14a353;
+            } else return {};
+        }
+    })()),
+    UA = _0x334d0c(0x2a8, 'X!dL'),
+    headers = {
+        'User-Agent': UA
+    },
+    PAGE_LIMIT = 0x64,
+    SEARCH_PAGE_LIMIT = 0x5,
+    WY_SOURCE = 'wy',
+    GID = {
+        'RECOMMENDED_SONGS': '1',
+        'RECOMMENDED_PLAYLISTS': '2',
+        'CHINESE_PLAYLISTS': '3',
+        'POP_PLAYLISTS': '4',
+        'ROCK_PLAYLISTS': '5',
+        'FOLK_PLAYLISTS': '6',
+        'ELECTRONIC_PLAYLISTS': '7',
+        'RAP_PLAYLISTS': '8',
+        'RNB_PLAYLISTS': '9',
+        'JAZZ_PLAYLISTS': '10',
+        'LIGHT_PLAYLISTS': '11',
+        'CLASSICAL_PLAYLISTS': '12',
+        'WESTERN_PLAYLISTS': '13',
+        'JAPANESE_PLAYLISTS': '14',
+        'KOREAN_PLAYLISTS': '15',
+        'SLEEP_PLAYLISTS': '16',
+        'STUDY_PLAYLISTS': '17',
+        'WORKOUT_PLAYLISTS': '18',
+        'TOPLISTS': '19',
+        'NEW_ALBUMS': '20',
+        'TOP_ARTISTS': '21',
+        'ARTIST_ALBUMS': '22',
+        'SEARCH_PLAYLISTS': '23',
+        'ACG_PLAYLISTS': '24',
+        'SOUNDTRACK_PLAYLISTS': '25'
+    },
+    appConfig = {
+        'ver': 0x1,
+        'name': _0x334d0c(0x220, '6ptm'),
+        'message': '',
+        'warning': '',
+        'desc': '',
+        'tabLibrary': {
+            'name': '探索',
+            'groups': [{
+                'name': _0x334d0c(0x3ad, 'w#bz'),
+                'type': _0x334d0c(0x25b, '73LT'),
+                'ui': 0x1,
+                'showMore': ![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x32c, '9X0U')]
+                }
+            }, {
+                'name': '推荐歌单',
+                'type': _0x334d0c(0x264, '[Zz1'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['RECOMMENDED_PLAYLISTS']
+                }
+            }, {
+                'name': '官方榜单',
+                'type': 'playlist',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['TOPLISTS']
+                }
+            }, {
+                'name': _0x334d0c(0x318, '83)C'),
+                'type': 'album',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['NEW_ALBUMS']
+                }
+            }, {
+                'name': '热门歌手',
+                'type': 'artist',
+                'ui': 0x0,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x233, 'VYDp')]
+                }
+            }, {
+                'name': '华语',
+                'type': 'playlist',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['CHINESE_PLAYLISTS']
+                }
+            }, {
+                'name': '流行',
+                'type': _0x334d0c(0x3c3, '73LT'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['POP_PLAYLISTS']
+                }
+            }, {
+                'name': '摇滚',
+                'type': _0x334d0c(0x1e6, 'mrNw'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x1f5, '*IU8')]
+                }
+            }, {
+                'name': '民谣',
+                'type': _0x334d0c(0x39d, 'h8*w'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['FOLK_PLAYLISTS']
+                }
+            }, {
+                'name': '电子',
+                'type': 'playlist',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x1f8, 'ziEG')]
+                }
+            }, {
+                'name': '说唱',
+                'type': 'playlist',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x262, 'mrNw')]
+                }
+            }, {
+                'name': _0x334d0c(0x37b, 'VYDp'),
+                'type': _0x334d0c(0x3c3, '73LT'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['RNB_PLAYLISTS']
+                }
+            }, {
+                'name': '爵士',
+                'type': _0x334d0c(0x2a6, '(0wU'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x20d, 'CDoN')]
+                }
+            }, {
+                'name': '轻音乐',
+                'type': _0x334d0c(0x26d, '4#mE'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x2e0, 'E^mi')]
+                }
+            }, {
+                'name': '古典',
+                'type': _0x334d0c(0x29c, 'CDoN'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x2b6, 'E^mi')]
+                }
+            }, {
+                'name': _0x334d0c(0x272, '*lUf'),
+                'type': _0x334d0c(0x212, ')!qe'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['ACG_PLAYLISTS']
+                }
+            }, {
+                'name': _0x334d0c(0x2a1, '%U[I'),
+                'type': _0x334d0c(0x3bf, '#bUh'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x21c, '7dS1')]
+                }
+            }, {
+                'name': '欧美',
+                'type': _0x334d0c(0x3c4, 'r7[m'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x2fe, '9Y9T')]
+                }
+            }, {
+                'name': '日语',
+                'type': _0x334d0c(0x28d, '#AtH'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['JAPANESE_PLAYLISTS']
+                }
+            }, {
+                'name': '韩语',
+                'type': _0x334d0c(0x30f, '9X0U'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x2c2, '^Gk7')]
+                }
+            }, {
+                'name': '睡前',
+                'type': 'playlist',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['SLEEP_PLAYLISTS']
+                }
+            }, {
+                'name': '学习',
+                'type': _0x334d0c(0x29c, 'CDoN'),
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID[_0x334d0c(0x35c, '#AtH')]
+                }
+            }, {
+                'name': '运动',
+                'type': 'playlist',
+                'ui': 0x1,
+                'showMore': !![],
+                'ext': {
+                    'gid': GID['WORKOUT_PLAYLISTS']
+                }
+            }]
+        },
+        'tabMe': {
+            'name': '我的',
+            'groups': [{
+                'name': '红心',
+                'type': _0x334d0c(0x249, 'wQSI')
+            }, {
+                'name': '歌单',
+                'type': 'playlist'
+            }, {
+                'name': '专辑',
+                'type': _0x334d0c(0x26f, 'uOS0')
+            }, {
+                'name': _0x334d0c(0x35e, '#AtH'),
+                'type': _0x334d0c(0x3b3, 'VYDp')
+            }]
+        },
+        'tabSearch': {
+            'name': '搜索',
+            'groups': [{
+                'name': '歌曲',
+                'type': 'song',
+                'ext': {
+                    'type': 'song'
+                }
+            }, {
+                'name': '歌单',
+                'type': _0x334d0c(0x29c, 'CDoN'),
+                'ext': {
+                    'type': _0x334d0c(0x3c3, '73LT')
+                }
+            }, {
+                'name': '专辑',
+                'type': 'album',
+                'ext': {
+                    'type': _0x334d0c(0x28e, 'h8*w')
+                }
+            }, {
+                'name': '歌手',
+                'type': _0x334d0c(0x2bd, 'CDoN'),
+                'ext': {
+                    'type': _0x334d0c(0x28c, 'r7[m')
+                }
+            }]
+        }
+    },
+    PLAYLIST_CATS = {
+        [GID[_0x334d0c(0x3b6, 'CDoN')]]: '华语',
+        [GID['POP_PLAYLISTS']]: '流行',
+        [GID[_0x334d0c(0x231, '00]y')]]: '摇滚',
+        [GID[_0x334d0c(0x367, '!#eU')]]: '民谣',
+        [GID['ELECTRONIC_PLAYLISTS']]: '电子',
+        [GID[_0x334d0c(0x276, '!#eU')]]: '说唱',
+        [GID[_0x334d0c(0x2a7, 'o)MN')]]: 'R&B',
+        [GID[_0x334d0c(0x1ff, '#bUh')]]: '爵士',
+        [GID[_0x334d0c(0x2b0, 'X!dL')]]: _0x334d0c(0x3a8, 'CDoN'),
+        [GID[_0x334d0c(0x3a9, 'VYDp')]]: '古典',
+        [GID['WESTERN_PLAYLISTS']]: '欧美',
+        [GID[_0x334d0c(0x2ef, '2PV^')]]: '日语',
+        [GID[_0x334d0c(0x2fb, '3CM8')]]: '韩语',
+        [GID['SLEEP_PLAYLISTS']]: '睡前',
+        [GID[_0x334d0c(0x278, 'ziEG')]]: '学习',
+        [GID[_0x334d0c(0x2bb, 'Ziis')]]: '运动',
+        [GID['ACG_PLAYLISTS']]: _0x334d0c(0x272, '*lUf'),
+        [GID['SOUNDTRACK_PLAYLISTS']]: _0x334d0c(0x24e, '3CM8')
+    },
+    PLAYLIST_SONG_GIDS = [GID[_0x334d0c(0x1e7, 'X!dL')], GID[_0x334d0c(0x389, 'Ziis')], GID[_0x334d0c(0x24f, '(0wU')], GID['ROCK_PLAYLISTS'], GID[_0x334d0c(0x2d9, 'p%21')], GID[_0x334d0c(0x2d8, 'mrNw')], GID[_0x334d0c(0x232, 'Y[Au')], GID['RNB_PLAYLISTS'], GID['JAZZ_PLAYLISTS'], GID[_0x334d0c(0x2af, '*lUf')], GID[_0x334d0c(0x2b1, ')!qe')], GID[_0x334d0c(0x2f9, 'rO$D')], GID[_0x334d0c(0x2bf, 'WR(8')], GID[_0x334d0c(0x1f1, '8orA')], GID[_0x334d0c(0x28f, 'mrNw')], GID['STUDY_PLAYLISTS'], GID[_0x334d0c(0x23c, '#AtH')], GID['ACG_PLAYLISTS'], GID[_0x334d0c(0x2a9, 'rO$D')], GID[_0x334d0c(0x35d, 'cw35')], GID[_0x334d0c(0x2b2, '^Gk7')]],
+    NO_PAGINATION_GIDS = [GID['RECOMMENDED_SONGS'], GID[_0x334d0c(0x2a2, '00]y')], GID[_0x334d0c(0x364, '^Gk7')], GID[_0x334d0c(0x363, '2PV^')]];
+
+function withWyHeaders(_0x1dea49 = {}) {
+    const _0x18597a = _0x334d0c,
+        _0x2ed174 = {
+            'HOUKK': 'https://music.163.com/',
+            'Wdfjj': _0x18597a(0x2ac, '*IU8')
+        };
+    return {
+        ...headers,
+        'Referer': _0x2ed174[_0x18597a(0x306, 'WR(8')],
+        'Origin': _0x2ed174[_0x18597a(0x20b, '!#eU')],
+        ..._0x1dea49
+    };
+}
+
+function safeArgs(_0xdbfa40) {
+    const _0x148fcb = _0x334d0c,
+        _0x282ee6 = {
+            'aJQzA': function(_0xe9d9b, _0x4085d2) {
+                return _0xe9d9b === _0x4085d2;
+            },
+            'jgNZF': 'string',
+            'CvLkl': function(_0x1f2a1f, _0x34ea35) {
+                return _0x1f2a1f(_0x34ea35);
+            },
+            'cOAUf': function(_0x395060, _0x1b2d40) {
+                return _0x395060 ?? _0x1b2d40;
+            }
+        };
+    return _0x282ee6['aJQzA'](typeof _0xdbfa40, _0x282ee6[_0x148fcb(0x227, '73LT')]) ? _0x282ee6[_0x148fcb(0x34d, '*IU8')](argsify, _0xdbfa40) : _0x282ee6[_0x148fcb(0x3a6, '9Y9T')](_0xdbfa40, {});
+}
+
+function _0x205c(_0xd12a83, _0x484ac3) {
+    const _0x5787c4 = _0x5787();
+    return _0x205c = function(_0x205c55, _0x20b755) {
+        _0x205c55 = _0x205c55 - 0x1de;
+        let _0x53a86b = _0x5787c4[_0x205c55];
+        if (_0x205c['jXXqdx'] === undefined) {
+            var _0x1fee74 = function(_0x380979) {
+                const _0x143bcc = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';
+                let _0x111302 = '',
+                    _0x274bd5 = '';
+                for (let _0x23c3c9 = 0x0, _0x3129bb, _0x28fa52, _0x5b3fdd = 0x0; _0x28fa52 = _0x380979['charAt'](_0x5b3fdd++); ~_0x28fa52 && (_0x3129bb = _0x23c3c9 % 0x4 ? _0x3129bb * 0x40 + _0x28fa52 : _0x28fa52, _0x23c3c9++ % 0x4) ? _0x111302 += String['fromCharCode'](0xff & _0x3129bb >> (-0x2 * _0x23c3c9 & 0x6)) : 0x0) {
+                    _0x28fa52 = _0x143bcc['indexOf'](_0x28fa52);
+                }
+                for (let _0x761d78 = 0x0, _0xe7cda1 = _0x111302['length']; _0x761d78 < _0xe7cda1; _0x761d78++) {
+                    _0x274bd5 += '%' + ('00' + _0x111302['charCodeAt'](_0x761d78)['toString'](0x10))['slice'](-0x2);
+                }
+                return decodeURIComponent(_0x274bd5);
+            };
+            const _0x3dc86b = function(_0x474dc6, _0x40afd4) {
+                let _0x88f10b = [],
+                    _0x11c3be = 0x0,
+                    _0x1a7874, _0x472709 = '';
+                _0x474dc6 = _0x1fee74(_0x474dc6);
+                let _0x29f8b7;
+                for (_0x29f8b7 = 0x0; _0x29f8b7 < 0x100; _0x29f8b7++) {
+                    _0x88f10b[_0x29f8b7] = _0x29f8b7;
+                }
+                for (_0x29f8b7 = 0x0; _0x29f8b7 < 0x100; _0x29f8b7++) {
+                    _0x11c3be = (_0x11c3be + _0x88f10b[_0x29f8b7] + _0x40afd4['charCodeAt'](_0x29f8b7 % _0x40afd4['length'])) % 0x100, _0x1a7874 = _0x88f10b[_0x29f8b7], _0x88f10b[_0x29f8b7] = _0x88f10b[_0x11c3be], _0x88f10b[_0x11c3be] = _0x1a7874;
+                }
+                _0x29f8b7 = 0x0, _0x11c3be = 0x0;
+                for (let _0x5db231 = 0x0; _0x5db231 < _0x474dc6['length']; _0x5db231++) {
+                    _0x29f8b7 = (_0x29f8b7 + 0x1) % 0x100, _0x11c3be = (_0x11c3be + _0x88f10b[_0x29f8b7]) % 0x100, _0x1a7874 = _0x88f10b[_0x29f8b7], _0x88f10b[_0x29f8b7] = _0x88f10b[_0x11c3be], _0x88f10b[_0x11c3be] = _0x1a7874, _0x472709 += String['fromCharCode'](_0x474dc6['charCodeAt'](_0x5db231) ^ _0x88f10b[(_0x88f10b[_0x29f8b7] + _0x88f10b[_0x11c3be]) % 0x100]);
+                }
+                return _0x472709;
+            };
+            _0x205c['YyqRQV'] = _0x3dc86b, _0xd12a83 = arguments, _0x205c['jXXqdx'] = !![];
+        }
+        const _0x1b0c92 = _0x5787c4[0x0],
+            _0xf0a037 = _0x205c55 + _0x1b0c92,
+            _0x45c190 = _0xd12a83[_0xf0a037];
+        return !_0x45c190 ? (_0x205c['rIgdGc'] === undefined && (_0x205c['rIgdGc'] = !![]), _0x53a86b = _0x205c['YyqRQV'](_0x53a86b, _0x20b755), _0xd12a83[_0xf0a037] = _0x53a86b) : _0x53a86b = _0x45c190, _0x53a86b;
+    }, _0x205c(_0xd12a83, _0x484ac3);
+}
+
+function toHttps(_0x540e4b) {
+    if (!_0x540e4b) return '';
+    return ('' + _0x540e4b)['replace'](/^http:\/\//, 'https://');
+}
+
+function coverSize(_0x5a08ee, _0x33a49a = 0x1f4) {
+    const _0x27d3c2 = _0x334d0c,
+        _0x2a1129 = {
+            'jEGiK': function(_0x418696, _0x1b6bd2) {
+                return _0x418696(_0x1b6bd2);
+            },
+            'lzfuJ': _0x27d3c2(0x338, '9X0U')
+        },
+        _0x1ff115 = _0x2a1129['jEGiK'](toHttps, _0x5a08ee);
+    if (!_0x1ff115) return '';
+    if (_0x1ff115['includes'](_0x2a1129[_0x27d3c2(0x2e7, 'X!dL')])) return _0x1ff115;
+    return _0x1ff115 + '?param=' + _0x33a49a + 'y' + _0x33a49a;
+}
+
+function artistListOf(_0x5c2b30) {
+    const _0x374456 = _0x334d0c;
+    return _0x5c2b30?.['ar'] ?? _0x5c2b30?.[_0x374456(0x391, 'w#bz')] ?? [];
+}
+
+function artistNameOf(_0x296bd1) {
+    const _0x14798b = _0x334d0c,
+        _0x2beeba = {
+            'hQsba': function(_0x50d5a9, _0x5f01be) {
+                return _0x50d5a9(_0x5f01be);
+            }
+        };
+    return _0x2beeba['hQsba'](artistListOf, _0x296bd1)[_0x14798b(0x2f5, '@2&$')](_0xf9c66e => _0xf9c66e?.[_0x14798b(0x34b, 'ziEG')] ?? '')[_0x14798b(0x2b8, '7dS1')](Boolean)[_0x14798b(0x2df, '!#eU')]('/');
+}
+
+function formatNumber(_0xa9718a) {
+    const _0x5b454d = _0x334d0c,
+        _0x2beca6 = {
+            'FjsvI': function(_0x37d513, _0x55da9d) {
+                return _0x37d513 >= _0x55da9d;
+            },
+            'oAlii': function(_0x6aae59, _0x422c1b) {
+                return _0x6aae59 / _0x422c1b;
+            },
+            'OsqAa': function(_0x3a0551, _0x3cb2fd) {
+                return _0x3a0551 >= _0x3cb2fd;
+            }
+        };
+    if (!_0xa9718a) return '';
+    if (_0x2beca6[_0x5b454d(0x285, '9kr^')](_0xa9718a, 0x5f5e100)) return _0x2beca6['oAlii'](_0xa9718a, 0x5f5e100)[_0x5b454d(0x291, '#bUh')](0x1) + '亿';
+    if (_0x2beca6[_0x5b454d(0x241, '[Zz1')](_0xa9718a, 0x2710)) return (_0xa9718a / 0x2710)['toFixed'](0x1) + '万';
+    return '' + _0xa9718a;
+}
+async function fetchJson(_0xcea0b, _0x3f6f33 = {}) {
+    const _0x5a345e = _0x334d0c,
+        _0x34dc76 = {
+            'iLReG': function(_0x1df0d1, _0x283646) {
+                return _0x1df0d1(_0x283646);
+            },
+            'qmpML': 'rAwIW',
+            'NRtMA': _0x5a345e(0x347, 'p%21'),
+            'NzTNQ': _0x5a345e(0x211, '6ogh')
+        };
+    try {
+        if (_0x34dc76['qmpML'] !== _0x34dc76[_0x5a345e(0x33f, 'wQSI')]) {
+            const {
+                data: _0x3baef1
+            } = await $fetch[_0x5a345e(0x1f6, '73LT')](_0xcea0b, {
+                'headers': _0x34dc76[_0x5a345e(0x2b4, '@2&$')](withWyHeaders, _0x3f6f33)
+            });
+            return safeArgs(_0x3baef1);
+        } else return _0x34dc76[_0x5a345e(0x31b, '4#mE')](_0x1e3ba2, _0x54b8f7);
+    } catch (_0x5e7f21) {
+        return console['error'](_0x34dc76[_0x5a345e(0x3a2, '^Gk7')], _0xcea0b, _0x5e7f21), {};
+    }
+}
+
+function mapSong(_0x33706c, _0x57abb3 = {}) {
+    const _0x4a660e = _0x334d0c,
+        _0x14874b = {
+            'YdkXB': function(_0x2fed3a, _0x7ce1d1) {
+                return _0x2fed3a(_0x7ce1d1);
+            },
+            'FsowT': function(_0xf9e2c4, _0x1df7fe) {
+                return _0xf9e2c4(_0x1df7fe);
+            },
+            'BJKZr': function(_0x281ae3, _0x1cf6b7) {
+                return _0x281ae3 / _0x1cf6b7;
+            },
+            'RIQpy': function(_0x14a964, _0x2546a0) {
+                return _0x14a964 === _0x2546a0;
+            },
+            'jtmky': function(_0x8b6e0b, _0xef021a) {
+                return _0x8b6e0b === _0xef021a;
+            },
+            'UdzFq': function(_0x56a6cd, _0x34915b, _0x5e08ce) {
+                return _0x56a6cd(_0x34915b, _0x5e08ce);
+            }
+        },
+        _0x5491cd = _0x14874b[_0x4a660e(0x22b, 'CDoN')](artistListOf, _0x33706c),
+        _0x364b83 = _0x33706c?.['al'] ?? _0x33706c?.[_0x4a660e(0x39e, '*IU8')] ?? _0x57abb3[_0x4a660e(0x3aa, 'cw35')] ?? {},
+        _0x2ea913 = _0x33706c?.['id'] ?? _0x57abb3['id'] ?? '',
+        _0x5b242a = _0x33706c?.['name'] ?? _0x57abb3['name'] ?? '',
+        _0x1e302a = artistNameOf(_0x33706c) || _0x57abb3[_0x4a660e(0x33b, 'rO$D')] || '',
+        _0x434fb6 = _0x364b83?.['name'] ?? _0x57abb3[_0x4a660e(0x373, 'Y[Au')] ?? '',
+        _0x3eda6b = _0x14874b[_0x4a660e(0x300, 'o)MN')](parseInt, _0x14874b['BJKZr'](_0x33706c?.['dt'] ?? _0x33706c?.[_0x4a660e(0x293, '@0(9')] ?? _0x57abb3[_0x4a660e(0x25f, '9kr^')] ?? 0x0, 0x3e8)),
+        _0x267b92 = _0x33706c?.['fee'] ?? 0x0,
+        _0x598df9 = _0x14874b['RIQpy'](_0x267b92, 0x1) || _0x14874b['RIQpy'](_0x267b92, 0x4) || _0x14874b[_0x4a660e(0x353, '^Gk7')](_0x267b92, 0x8);
+    return {
+        'id': '' + _0x2ea913,
+        'name': _0x5b242a,
+        'cover': coverSize(_0x364b83?.['picUrl'] ?? _0x364b83?.[_0x4a660e(0x223, 'bHQR')] ?? _0x57abb3['cover'] ?? '', 0x1f4),
+        'duration': _0x3eda6b,
+        'artist': {
+            'id': '' + (_0x5491cd[0x0]?.['id'] ?? _0x57abb3[_0x4a660e(0x37d, '73LT')] ?? ''),
+            'name': _0x1e302a,
+            'cover': _0x14874b[_0x4a660e(0x2ca, '6ogh')](coverSize, _0x5491cd[0x0]?.['img1v1Url'] ?? _0x57abb3[_0x4a660e(0x2ec, 'ziEG')] ?? '', 0x1f4)
+        },
+        'ext': {
+            'source': WY_SOURCE,
+            'songmid': '' + _0x2ea913,
+            'rid': '' + _0x2ea913,
+            'singer': _0x1e302a,
+            'songName': _0x5b242a,
+            'albumName': _0x434fb6,
+            'isVip': _0x598df9,
+            'fee': _0x267b92
+        }
+    };
+}
+
+function _0x5787() {
+    const _0x223d66 = (function() {
+        return [_0xodo, 'dLjUEsVjXJRiXagmXOiF.EWcwoxmNY.Tv7hCXrpB==', 'p8oCW7S', 'mGq8tmoW', 'dSoTWQtdU8ob', 'aSkBnuZcPG', 'W7dcMW4VW7OVWONdTKNdRq', 'W5e+WQ8', 'emooW6NdGmoei0C', 'WQHPue44W47cKdRdNHWxW5bZW7K3pCo2W7FdU8oI', 'WROkW47cMSkv', 'hWjI', 'f2TpW7nEW6e', '57255PMY5lQB6z2+5lQX', 'eLldGSkhWOe', 'W58FWOy', 'W5XNtSoZz2RdJbHl', 'W47cJCk9m8o9', 'zcXMW6xcQW', 'zKNdRSkEWQC', 'xmkPcCkeW5S', 'c29rW6m', 'jtWaBSoX', 'gSodWQ/cLK3dMSkOWQRcTq', 'F8k5hmk7W6q', 'W73cQIbIW5ddUSoi', 'i8oPW4u9W6K', 'ACoKdCoSsJJdV0y', 'WPRcQ8kaymozAuVdS8kQW5VdH8kUaMtdN8o0WR8dt8k0W60', '5Poz5PA+W4i2WQ8', 'n0f/W41TW4uCWQlcMxLDkwxcUq', 'WOpdMCkflN7cJuCjW49jW7yxva', 'W5VcGabrW7ddI8o5W4jWWRZcPG', 'mSoTBI3cTW', 'W4tdHJC+W5tcUCoAWPW', 'gSo6WQhdRSoa', 'W47cLmkG', 'vvxdPsxdGWVcMmoRuSol', 'fSoEAaNcQa', 'bmo3sa', 'rColW7RdIa', 'lCkcW5jiW7FdMX7dJ8kNW6qLwmk/pSoNssO', 'W4z6WQySsw7cVmoPWRrva8kl', '54og6zsA5Q+t5PI9', 'nMfRW6Lq', 'WPpdK3C6W4bYgNm', 'jmoHWPKYva', 'mmotybVdUW', 'W4fLzCkTzJ7dQYLgW5e/', 'DmoIENNcUa', 'mGGhumoK', 'dSocAqq', 'W53dLwm5W4a', 'W4VcLmkJ', 'g8o8cIe', 'kKXUW7zd', 'umo7W6GyW4JdVCkU', 'WOPYW4ul', 'W6dcKGGOW4yY', '5B+r6kw15y+A5AkV', 'WPddK8k6uWxdHehdVSkKW6T+WOH3', 'W5P+qSkiya', 'WPRdTaPobKHBWR3dQKBdHW', 'hmkRsLxdR37cPJu', 'WOvVpCk+WOq', 'WOpcJIrKWOqKfaddKbJcGSoR', 'WP5XiCkcWQu', 'b8oJvrpdSXa', 'W5HldCk5W4G', 'W5HrkSkWW6NdQHddHY95W7FcKmoCW5lcTwhdQmoAgxLtEmojbmkJlCo9WQpdICkFoSkJFSoPWRWQWQS/WRBdTmkqq8ki', 'WPZcH8oNECoY', 'WPnsCxapWQddRvtdSci7W6LCWPzFr8kmWORdJmoErYpcLmkODYqgArTYW4xcVmk6WO/dTWTHWO3dHCkLWOddMG', 'rCkHkCk5', 'WPrnBa', 'W7WIWOG', 'yuNcNcf8', 'WOVcNSo8E8oJtXmT', 'WQ1ED3aX', 'W5ZcTSkye8o1', 'WQzXW5mkWQuHW5KUWO8ysZtcIW', 'mZfoFCoMW4BcO8k2qJT2gCoz', 'g8o+WOKkwCkDCeS', 'WPHaFSodaq', 'W51elG', 'gfZdPSkPWOi', 'W6GUWPjuW5VdMq', 'W5hcVCkbW5xdPW', 'zCk3W4JcKgpdS8k9WQVcQxi', 'WPTVW54wWPGG', 'A8o5yMtcNmksDa', 'FCo6CvJcKCkyB0e', 'WPZcHmoGFq', 're3cStjc', 'W4SvjCkfxCotASkDmmo0W6C', 'iSoxmmk7uIlcLSo+xrS0', 'WQOBW5C', 'kmkigwNcSMu', 'oCkvaNq', 'cSoKWOKhvmkgvK3cNq', 'bmo5lmklDqVcPCoKCcecefO', 'a2DoW7vgW5y/WPxcPuDbcf0', 'ACkqExFdHutcGKrfiZVcIbVcHmkq', 'fmkSW61M', 'W4rxn8kT', 'WRtdS8k+hNW', 'WOOfW5xcHCkulG', 'uSooW4JdPSo8', 'W4tcT8kXW67dPa', 'kH87yW', 'dSoQWOaAuSkC', 'o8o5e8obyq', 'WP3dIGP4kq', 'B8kUzLNdHG', 'W4zdESoqh8oDECoV', 'WQNcGCo9BmoE', 'W7FdT8kZf13cPhjT', 'bYDJCCo6', 'WReOW5ZdVCkc', 'WRVcGSkQtmoX', 'W7hcVG0fW4a', 'WOm9W6TJhq', 'WP9LW4iwWOW8', 'cSkHW6f6W5tdPZNdPa', 'gCkyEb0W', 'WQD8W4yqWQuYW4G7WOiivcNcI8kyWQS', 'kSoaWRW6zSkG', 'amoVWQtdQmo3x3S', 'dmo5gmkyAq', 'W7BcGGK8W54VWOxdJq', 'WOP1CNe4', 'W4SgWRbwW5W', 'WO4QW6ldQSkj', 'A27cHbb4', 'W43dKJu', 'imopWRldNSooAeTYW4reWQK', 'jCoxWR8SDmk4qwRcVmkN', 'dCkXCtWf', 'vSkXfSkAW4PHA8oh', 'WRZdNIP9jNLQ', 'ECo3yKBcMmkfseW+W44', 'W5pcSXWKW6e', 'WOZcHmo4F8oLCW4V', '5B+s6ksZ5y2p5Agx', 'mufSW4P7W4yeWRa', 'WQBdKmk8p3W', 'W55wWPZdISkQaSkrW6NdQmkyW7q', 'WPnMtmk0DdFcPa', 'WRddSmklDtNdOxpdKW', 'zehdUmkjWRGsW7XYWRJdU8keW4yP', 'pWXGxCozW77cNCoyo1CtDmkIW5dcVmoqi8oGWOZdSmktW7rZmSoAWQZdJmkbW6uDW4xcUa3dKmkmW5RcLb/dRmkeWR5QW73dUGdcRY/dJSo/fmobWRtdK8oYWRRdLCkJW5hcKGtdRCk8WPyfW5ZdUSoTW4bgW4WpWPmWW41dmhddJCokW6ifkmoKdCowcCo5aCobW53cHCkMW7fCWPVcG3ZdO3dcU0tdQCoPzxldJSkUlCo3kCoqw8krpIJcMSkF', 'zCoTW5xdO8oPaYGlwb0dW7tdTMBdV8oinf7cSmkM', 'W4rxp8kJW7hcK1dcNsX4', 'bCkDjuVcHq', 'laOIDSoTW4NdH8k8xmkTWP7dO2i2FCo2W5xdQ8o+W5mT', 'u3FdKSk/WO82', 'kmo+mSo5va', 'WQCrW5FdJCkVW5tdLxb8WOldU0NdPGRdOa', 'pIPDFmoHW43cRmk7tYbVhCozW4NcJG', 'kSoAEsldHsSmrWFcLcaCyCoBW7PGfN5A', 'WQqiW5nhmXdcSmovWOT/pmkQWQJdMCkMW7S', 'W7/cNexcGdBcKCkMuCoVWOm', 'dmoNW7ahW4K', 'WQNcNmk3rSoNua', 'pCo7wZ/cImoaW48ZW4/cRMz6W49rEgtcPmkIdq'].concat((function() {
+            return ['W4VcPX9OW6i', 'WP1pAxqzW6G', 'WP1jD0uDW7NcQG', 'WOrfW7a9', 'gmoeoCobDGJdNYtdMSoUWOL9W6bGWQ4rrW', 'FSo6EulcMa', 'r8kVa8kkW5v8', 'W6ZdLcGQW5K', 'W5egWQXYW7ddRSkdEuqGW7VcH2FdGW4RvMe', 'WRNdRmkHav3dUYL/W651W5yQzaNcGaS2qCknW6nLWOmxW5nldvxdKSk5pCoxWPFdKCkDj8oPW6aTkcKbWRCg', 'W7C2WP1sW7i', 'WRWcW4bqmrBcSmovWOT/pmkQWQJdMCkMW7S', 'C8kDB3tdQW', 'WPzJW4ipWOXYymoLWRCMx8kSWRa/ySkRrSoYWOHzj8oFWQ0oW4unpSkLtKNcPfzxjSoEfSktW4THp3b6WOiVW7ve', 'A0xdNaddRa', 'd8oKxrtdGHaMzYFcGH42tW', 'W5NcMmkkW7FdPW', 'i8oyW7Sd', 'i8oIgmo+', 'bvtdKmkeWOy', 'W4lcL8kJ', 'k8o5yKxcMmkdiv0HW59+vCkCsmk9WO4h', 'wSkJvZhdHI3cOHJcJq', 'FSo5FKBcJG', 'W4BdIhaYW5D2hcO', 'hCoKurW', 'sSkwW7S', 'qM7cVYfj', 'W7FdTmk8heFcTtS', 'WOmSW6tdTCkiWRhcQHnqWQ7dHgNdLNdcGHrurSoLimoUW63dRSo8W64hn8o1cSo7sCkIW6VcQmkf', 'cmouBHNdUq', 'sSkwmmkOW5W', 'WRVcMSkIqCoWrxZdMq', 'WRf8W4ywWQe/W5C5WOOsrZdcLmknWQfwrSkuWRdcVa', 'WO7cOCkpzmolDeldVmk3W5ldISkIbNS', 'WPK9W6pdSmkxW78', 'W4JdMIi3W4xcOG', 'WOBdNcm5W5pcTCobW48', 't8kdqcdcS8otW4ez', 'laqoW6qU', 'pmoxfCk6', 'mSo+xstcJ8owW5W+W4lcQhP/W51CzW', 'h8kMb2VcNG', 'W63dOcOEW5G', 'WOSKW6RcKmkZ', 'WQitW7FdLSk8', 'rCktW7lcQG', 'kJOgW745aa', 'hHL8qCo/', 'pSkvbq', 'xSkbW7RcVwVdMW', 'WQpdMI5YlW', 'hCkgAaCV', 'w8k2wfRdR2/cKwDYhWu', 'W5ldLJyQW4ZcPa', 'dCodpComDW', 'W7pcNSkPcmo5WRGpc8k6WQWnW5BcJSotnmoEW5RcQW', 'WOPsywml', 'W4v/wSkQ', 'rmkNiW', 'W4FdMwiPW59J', 'wem6', 'cmokW5i', 'rmkRn8kYW7XuW7e', 'W6RdMMNcPa', 'kICvW6yVsatcSNOdsHddOsv7WPuQdZhcQW0bjX7cVxjgW4RcSmokWOtdL8ksjshdLLddO3RcGmoJW5iI', 'yCoNW5pdUCoObtqvsXODW73dTM7dTCoqlG', 'W4G9WPvRW5G', 'W6VdVbCAW6hcNSoQWQisW4m/WRKyFColwa', 'rCk6jSkWW7LwW6BdPG', '57Yb5PIJ5lI76zYX5lQN', 'gSk1iLtcKf/dV8ojqJZdMLuoW7xdOfz0', 'F8oHC03cSW', 'ChZdLCkHWRW', 'WQ3dVCks', 'kZ0fW7mK', 'msCaW6qOaxZdTg8B', 'dSk/W6LU', 'W6ZdJ3dcSrFdV8oalCowW5fRuSomW5SGW7rmWR5TbL1NdSkrWP1MBCk+eCoKtmkanmk+iCk+ASooW57cO8kgWOnCeCkhW7K', 'W5miWQL4W7u', 'q8kNp8kmW6a', 'WR7dU2a4WOJdO8oEW61fWOpcLa', 'WQ5VdCkJWR0', 'W4lcH8kKW47dLNTo', 'WPddGSkye1q', 'W7iPWP9FW4VdJ8k1tW', 'bYi4W7Cm', 'WQW9W7JcG8kR', 'WR7dLZTOk3n8WOa', 'W4NcS8kymmoBWPqVoG', 'g8oeo8ovEa/dNZldMCo2WPS', 'W7pdIhlcUqO', 'AmkCoSkM', 'W5RdV3uwW7e', 'bSoIuZVdPW', 'WRZcNmkItmo/vW', 'nSoiWRtdH8ob', '5Pwj56oZ5lQX5P2u', 'W7T/oCkPW7K', 'iSoQh8oPuq', 'zmoAqKtcUG', 'W41Tr8kixW', 'WROaW7T+eG', 'W5pdMxq', 'WPr+W5qMWPq', 'WQ3dVCkEBZ0', 'W7mMWO8', 'iCoQbSoV', 'lslcH0lcTxtcOmoWz8o6mbW', 'W5tdUdelW7q', 'lbCKy8oT', 'W6pdVL7cPc0', 'W67cOZj7W5W', 'W5lcRmk7W4VdPW', 'W7JcPXTGW7W', 'g8oeo8ogCa7dNYG', 'oSoxd8kNsslcL8oo', 'WPZdVHLEcLDkWRRdVvFdKmodWQCMWRJdNMe', 'aazPqCozW6y', 'bmopW4y', 'rSkidmkVW6O', 'WOe1W6P8jq', 'zSkjWRHbWOepWReky8ovWP0', 'rwRdJG', 'uCkcW4JcNhO', 'WQxdUCkZg0W', 'WPrnza', 'px/dLbZdSslcRSkd', 'W7ZcOZLTW5q', 'W7hdIZTJjNCY', 'WRjQfq', 'W7hcLIm4W5W', 'rColW67dISoijq', 'W4z5W4HzgalcOSoU', 'gmo/bt/dTWxcUb/cQa', 'W7BcOSoYwxxcNYenWQKPWOi', 'jSobeaVdTq', 'W7yMWOq', 'lSoMmCoTDq', 'WPH+W5OlWPO6', 'WPTNlCkWWRG', 'AmkhW5lcULC', 'bCo3DmoVWQ8pWQddLGJdUIj+lW', 'W6pcQmoMbLZcHMK5W5i', 'WQ3cICkQASoo', 'h8ofBGxcQmo9W78', 'W6hcMbu6W5KcWOVdL1O', 'fZeyqCoqWRlcPCow', 'vmkLqvy', 'WRxdRCkNefRcQgK+', 'bWGABCoY', 'dCoFW5ysWRtcUSoGW7j4W6/dNanOCgvfW4XFkG', 'WRWeW6RcH8kW', 'WPi1W7P8fZa', 'WOJdQmonCmkoW4SpiSkwWPCNW7O', 'WPryESoHfG', 'WP05W79+cq', 'W4ddJN0', 'q8oFW5SsW6VcQmo+WQnJW7hcNWfPoG', 'WP1naSkTWRG', 'WR3dJZT/i3T9WPa', 'W5VdLxi3W512aYS', 'WPRcM8oQE8oJqZOXAfhcSvxcPf7dTW', 'W5pcMCkXW57dIwzoW6q'].concat((function() {
+                return ['WPq/W7D0bdFcNq', 'kCkzW5vhW6hdKrRdNmk2W7eOsmkGi8oN', 'F8k9W4/cG2VdRmkRWQ0', '5yMH5l6r6ikf', 'WOXFECoejCoC', 'A8kWA0BdSa', 'W5FcVSkula', 'W6NdMNW', 'W63cKmkPfSo2WQ8ib8k2WQGs', 'WRKiW4vkmrtcRCoqWOPT', 'WQFcG8o+BCoX', 'dmo3WPW', 'emo3mmkFEHFcQmo8zsqyf11t', 'WP85W6zLa2ldGmkQWQzodmoiWPddO8kyW4ekkSk/WRpdTmoltCk4Bd07W5xdKf/dQmkeFmk/WR92f8o1WP/dGCoMW7P1', 'WRFdT8kNne/cOM4', 'p8ouW7OsW4S', 'o8oJtaldKq', 'uuddLSkWWO4', 'WQhcGmkGq8oHqgVdJG', 'WQpdMIO', 'vK7cVsbC', 'dSo0EIldLa', 'WPHjDxKlW6JcQW/dUcu', 'gCo/wYtdPa4', 'WRddTmk3bepcJ2C9W6y', 'WP5qywu4', 'p8o+cCoMuc7dOY/dO8opWQ0', 'WPxdOW8LW6BcUmou', 'WOqBW5pdO8kI', 'xSk6m8kUW64nWRVcRq', 'WQeHW7NdI8k+', 'W6ZdJ3dcSrFdV8oalCoAW4PSuSoCWPbJWRqAW6iGaKu/amopWPCNmSk6dCoJsSoajSoTpmk9F8opW4ZcRSkmWPPzg8kBW6PGW4/dImoOg8oCgMpdGIJcMCoIWPPCkSonqSkmiwHbmCo7fmkFF8oMWPdcUmovWODKiGtcR3pcICkxW7C', 'W53dQri', 'lSo5h8oJsINdUa', 'v8k8m8k3W65dW53dPG', 'wg7dL8kZ', 'W6SRWP1kW5ldGSkJsgG', 'WQ9NbmkoWQuBWQtcSMa', 'fSkOW65KW4ZdPG', 'WOTkzhKqW7pcSq8', 'WQ/dNZ4', 'W5pdK2mzW5j0bG', 'i8krhgu', 'W4lcHI8wW4a', 'W7hdIwG', 'sKFcHXfM', 'dmodiSoeFa7dJItdMSoUWOL9W6bGWQ4rrW', 'WPBdQSkczcy', 'WRv6cmkeWPO', 'd8oMW5qJW6O', 'kmobCGtcQa', 'qSkCW7ZcO1FdM8kAWO0', 'WRRdTSk/zqy', 'WP9dBSoZdCoBzq', 'WPHEAmoFh8omFG', 'W6KOWOLDW5O', 'FCk0DvtdVG', 'iufYW5Xr', 'i3LZW6LD', 'fwDFW5naW7K', 'WObcW6i2WP4E', 'pCoJWOyBvW', 'w8kVnW', 'a29sW7vXW7OLWO3cTa', 'WP85W6zLa2ldGmkQWQPlfSkpWOlcPmodWP5CFCk9W7ldUSkka8kLygyIW5FdLGNcU8kzDSk7W7uNc8o0WOFdMmoSW788WPK', 'W7/cIw8GkNfvWPZdOv0', 'cmkyEXeXWRmZWOu', 'jri0C8oZ', 'l8ooWOFdTCoQw2XEW4OWWP3dSSoSW43cKCo5hIOQf8kiWONdLKBdVZCwkW', 'B8orAK3cSW', 'ofNdJCkQWPldQa', 'WRK3W4zBiq', 'jComdSk9sYa', 'WOC4W6f9', 'W7JcJHy8W5KYWO/dKq', 'lSk/mfxcSW', 'BN7dQSkGWOy', '6l2D6zYU5lIN', 'W4ZcGXfDW6ldKmoUW4PVWRFcPvyzBYNcUqJdHqq', 'sSkEW73cUK8', 'hCokWRG4Eq', 'd8oNWPOsqCkDBfe', '5O2r6i285PAS5Q+6', 'WQtdLmkJArO', 'WO/dPCkKrsi', 'WPtdJmopw8ofCJuqwqC', 'h8olcXBdMW', 'WPfyAmogh8kciSo9nCo5W4a0mtXdautdN2VcUaPYi8onBHhdRmkgWP92o8o8W6RdI8kcFe4hd8ovW5qMvs5f', 'W67cVsrNW4ldRq', 'nIqLuCoU', 'wSonW7pdNSobmGK5', 'zCkvpSkTW6nBxCoSiCk0WPtdSSoDWQ7dPaWK', 'W53dIguSW4aTqwhdHq/cUComWRuKW5fugSkrW6xdVCksW5ZcII8bjY/dKCoEBSkCtcVdRCo7WRa6WPFcTwKwEmojWR/dO3njWPD/kmktW5/cSSkVW5RdK8o0DvbU', 'W6KIWOXFW5/dImk1', 'eSoqm8kYDG', 'WPPrW64W', 'WQ9IbSkIWRSE', 'WQL2W4ymWO8', 'sCkOrvddUq', 'WPvhAgu', 'bmoSWOpdUmoJu2Xp', 'W7tdVbuaW6hcGSoHWRSnW5y1', 'WR9Ps1OF', 'bCoZWOuw', 'rSkIjSkNW7fEW6FdTG', 'WO57W5CgWPmHpmk+', 'lZiz', 'WPudW4JcKCkDoCofW4C', 'dxPiW7zbWQ9/W4ZcRubNe1ldHaaOqmkPWO4sxWaOFttcL1z5WO5nWQNcO1OHhbtdKmo7W7Wn', 'WQHZW4ulWO/cMSoIbgexW4tcL1tdRG', 'WPXeW7CLW49cWRCeWQyWAGpcSmoIWPnVEmkOW4RcJmoYW63cVSkKlbFdRMFdPLSlW7WtW4qkW6LgW4OEBmo0W5FdImkiW59PhWGFW4pdSxJdICoywCksumkfW5ZdGvNdOmo0uMpdSgrICg/dRCoMmxpcIWXLENRdRNldQXKozWG0WOdcSSkODghdP8ksxCkovvvNd8kmkSkkW6S', 't8oiW4JdMSoA', 'WOHszhiiW6NcLrldQt8', 'rGbNW6G', 'fCoPtSoBWPC5kSklc8kFWQBdUSo7WOy', 'WOrCW6iSWPKeW6Sd', 'iczzE8o4W5/cUCk5sJXNc8oAW5hcNmoQbSohWQVdI8kZ', 'W5ddQ2ikW4u', 'W7RcGW8TW5L8W4xcJfBdTaFcUCkmWPv/W6JdQftcOSoRmqG2hhWDWRlcGCoKWR8uWQpcVxrCW4pdUmkSzSoVgCozWOfaWOiWlmkzW7BdHrrRW7VcUa', 'mJOcW4mUhG', 'heXFW4D/', 'WP3cGmocE8oM', 'W7JcJgOLF19fWPBdNxhdRa', 'W7/cQJjDW5G', 'g8oZsb3dTWeQ', 'jmo2mW3dNa', 'W4/dTfBcHcxcI8kWuSo3W6vbD8oMWQzfWPe', 'eSoVWPddHmoUwxC', 'rConW67dISoE', 'WRJdSSkJouW', 'fJevtCobWQpcPmosAmkuWQtdMvvl', 'uCkRmW', 'kCoUdG', 'F8kiAxddIeNcNuznosJcKqtcKCkAWPyVicRdSa', 'gaTaySo/', 'smkDW6NcQLddTSksWPNcSvpdVW', 'bmohW4axW6m', 'pvHmW6ri', 'WOPPuhKZ', 'WPpcINzUWPldQmkbWQyzW7aSWQux', 'pSobWRJdM8oqALn6W45CWRpdHmomW40', 'jmkEeMZcOgNdLmoL', 'WPVcMCoNDW', 'WOq9W758ba', 'xSkZW5tcU3m', 'pmkdeeJcTa', 'bSoEW78CW6S', 'qN3dK8k7', 'W7XVk8kSW4W', 'fSkKyJiK', 'fg1uW7rO', 'W6lcRIG', 'aCoCgSk+tW', 'W7tdKMFcLbBcQq', 'BmkClCk5W7LyvmoYkmk0WPZdUmofWRq', 'WP0GW6JdRmkU', 'W5hcTSkEiCosWO8', 'wmkgW77cOuBdNSknWPO', 'c37dJ8k2WPldU8oLW5/cHCkOFmoMW6VcTqr/WQj3WPfzFxi', 'gCo6wqJdUGS8CG', 'WRvXyvGV', 'bYjrqmoK'];
+            }()));
+        }()));
+    }());
+    _0x5787 = function() {
+        return _0x223d66;
+    };
+    return _0x5787();
+};
+
+function mapPlaylistCard(_0x2daea5, _0x4493ec) {
+    const _0xce5fcc = _0x334d0c,
+        _0x5460bd = {
+            'Cfuxd': function(_0x5e78b0, _0x1e2aca, _0x3f8e8e) {
+                return _0x5e78b0(_0x1e2aca, _0x3f8e8e);
+            },
+            'aLUWz': _0xce5fcc(0x2fd, '6ogh'),
+            'Lhfwf': function(_0x348f7b, _0x4ace44, _0x6afc8f) {
+                return _0x348f7b(_0x4ace44, _0x6afc8f);
+            }
+        },
+        _0x1adad3 = _0x2daea5?.[_0xce5fcc(0x35b, '^Gk7')] ?? {},
+        _0x497d2b = _0x2daea5?.[_0xce5fcc(0x33d, 'wQSI')] ?? 0x0,
+        _0x25b3af = _0x2daea5?.[_0xce5fcc(0x2aa, ')(x3')] ?? 0x0;
+    return {
+        'id': '' + (_0x2daea5?.['id'] ?? ''),
+        'name': _0x2daea5?.[_0xce5fcc(0x322, 'Ziis')] ?? '',
+        'cover': _0x5460bd[_0xce5fcc(0x21d, '83)C')](coverSize, _0x2daea5?.['coverImgUrl'] ?? _0x2daea5?.['picUrl'] ?? _0x2daea5?.['coverUrl'] ?? '', 0x1f4),
+        'artist': {
+            'id': '' + (_0x1adad3?.[_0xce5fcc(0x2e9, 'cw35')] ?? _0x2daea5?.[_0xce5fcc(0x35f, 'w#bz')] ?? 'wy'),
+            'name': _0x1adad3?.[_0xce5fcc(0x358, 'bRP)')] ?? _0x2daea5?.[_0xce5fcc(0x371, '7dS1')] ?? _0x2daea5?.['recommendText'] ?? _0x5460bd['aLUWz'],
+            'cover': _0x5460bd['Lhfwf'](coverSize, _0x1adad3?.[_0xce5fcc(0x275, '[Zz1')] ?? '', 0xc8)
+        },
+        'desc': _0x497d2b > 0x0 ? formatNumber(_0x497d2b) + _0xce5fcc(0x230, '#bUh') + _0x25b3af + '首' : _0x25b3af + '首',
+        'ext': {
+            'gid': '' + _0x4493ec,
+            'id': '' + (_0x2daea5?.['id'] ?? ''),
+            'type': _0xce5fcc(0x382, '7dS1')
+        }
+    };
+}
+
+function mapAlbumCard(_0x565278, _0x51e3fa = GID[_0x334d0c(0x29a, '[Zz1')]) {
+    const _0x5224de = _0x334d0c,
+        _0x392001 = {
+            'oCdJB': function(_0x4a432f, _0x9ef924, _0x21a3d7) {
+                return _0x4a432f(_0x9ef924, _0x21a3d7);
+            },
+            'obGtB': _0x5224de(0x1fb, '@2&$')
+        },
+        _0x108327 = _0x565278?.[_0x5224de(0x2b5, 'p%21')] ?? _0x565278?.[_0x5224de(0x30a, '%U[I')]?.[0x0] ?? {},
+        _0x637c3e = _0x565278?.[_0x5224de(0x375, 'Ziis')] ?? _0x565278?.[_0x5224de(0x20c, '8orA')] ?? '';
+    return {
+        'id': '' + (_0x565278?.['id'] ?? ''),
+        'name': _0x565278?.[_0x5224de(0x1e4, '6ptm')] ?? '',
+        'cover': _0x392001[_0x5224de(0x314, 'bRP)')](coverSize, _0x565278?.[_0x5224de(0x396, '00]y')] ?? _0x565278?.[_0x5224de(0x219, '@0(9')] ?? '', 0x1f4),
+        'artist': {
+            'id': '' + (_0x108327?.['id'] ?? ''),
+            'name': _0x108327?.[_0x5224de(0x37e, 'o)MN')] ?? '',
+            'cover': coverSize(_0x108327?.[_0x5224de(0x3bb, 'poh!')] ?? _0x108327?.['img1v1Url'] ?? '', 0xc8)
+        },
+        'desc': _0x565278?.['size'] ? _0x565278[_0x5224de(0x23b, 'rO$D')] + '首' : '',
+        'ext': {
+            'gid': '' + _0x51e3fa,
+            'id': '' + (_0x565278?.['id'] ?? ''),
+            'type': _0x392001['obGtB']
+        }
+    };
+}
+
+function mapArtistCard(_0x5cfcc4, _0x5e5fda = GID[_0x334d0c(0x251, '9X0U')]) {
+    const _0x59a6d6 = _0x334d0c,
+        _0x100d2f = {
+            'wXoPo': function(_0x3d2d09, _0x26f369, _0x8db36e) {
+                return _0x3d2d09(_0x26f369, _0x8db36e);
+            },
+            'MHfgq': function(_0x20d066, _0x2d8206) {
+                return _0x20d066(_0x2d8206);
+            },
+            'EqYaP': 'song',
+            'vvQVz': _0x59a6d6(0x265, 'w#bz')
+        },
+        _0x2e312b = '' + (_0x5cfcc4?.['id'] ?? ''),
+        _0x1eac2b = _0x5cfcc4?.[_0x59a6d6(0x3be, '7dS1')] ?? '',
+        _0xebde53 = _0x100d2f[_0x59a6d6(0x3b1, 'wQSI')](coverSize, _0x5cfcc4?.[_0x59a6d6(0x372, ')!qe')] ?? _0x5cfcc4?.[_0x59a6d6(0x223, 'bHQR')] ?? '', 0x1f4),
+        _0xad0c54 = _0x5cfcc4?.[_0x59a6d6(0x39a, '00]y')] ?? 0x0;
+    return {
+        'id': _0x2e312b,
+        'name': _0x1eac2b,
+        'cover': _0xebde53,
+        'avatar': _0xebde53,
+        'img': _0xebde53,
+        'pic': _0xebde53,
+        'desc': _0xad0c54 > 0x0 ? _0x100d2f['MHfgq'](formatNumber, _0xad0c54) + '粉丝' : '',
+        'artist': {
+            'id': _0x2e312b,
+            'name': _0x1eac2b,
+            'cover': _0xebde53
+        },
+        'groups': [{
+            'name': _0x59a6d6(0x23e, 'cw35'),
+            'type': _0x100d2f[_0x59a6d6(0x30d, 'juYf')],
+            'ext': {
+                'gid': GID[_0x59a6d6(0x299, '#bUh')],
+                'id': _0x2e312b
+            }
+        }, {
+            'name': '专辑',
+            'type': _0x100d2f[_0x59a6d6(0x245, '*IU8')],
+            'ext': {
+                'gid': GID[_0x59a6d6(0x263, 'X!dL')],
+                'id': _0x2e312b
+            }
+        }],
+        'ext': {
+            'gid': '' + _0x5e5fda,
+            'id': _0x2e312b
+        }
+    };
+}
+async function loadPlaylistSongs(_0x13a09b, _0x1c609a = 0x1) {
+    const _0x27d173 = _0x334d0c,
+        _0x145f76 = {
+            'EhQeA': function(_0x3ea0eb, _0x3c457b) {
+                return _0x3ea0eb != _0x3c457b;
+            },
+            'SziXf': function(_0x400847, _0xd1406f) {
+                return _0x400847(_0xd1406f);
+            },
+            'QtGul': function(_0xc9151e, _0x8d8d0f) {
+                return _0xc9151e * _0x8d8d0f;
+            },
+            'SoTcv': function(_0x5c8d9e, _0x35c159) {
+                return _0x5c8d9e - _0x35c159;
+            },
+            'pFKqw': function(_0x2a08ad, _0x227f2d) {
+                return _0x2a08ad + _0x227f2d;
+            },
+            'Vvhhs': function(_0x3b1ddb, _0x5c2b1c) {
+                return _0x3b1ddb > _0x5c2b1c;
+            },
+            'HlLku': function(_0x587063, _0x2b4891) {
+                return _0x587063 === _0x2b4891;
+            },
+            'WxTaD': _0x27d173(0x226, 'o)MN'),
+            'bldur': function(_0x1f12b5, _0x22db61) {
+                return _0x1f12b5(_0x22db61);
+            },
+            'gbBSB': function(_0xf3ca33, _0x3c154e) {
+                return _0xf3ca33 + _0x3c154e;
+            }
+        };
+    if (!_0x13a09b) return [];
+    const _0x28e7fc = await _0x145f76[_0x27d173(0x2fa, 'WR(8')](fetchJson, 'https://music.163.com/api/v6/playlist/detail?id=' + _0x13a09b + '&n=0&s=0'),
+        _0x3cd1ac = _0x28e7fc?.[_0x27d173(0x3bf, '#bUh')] ?? {},
+        _0x20a056 = _0x145f76[_0x27d173(0x360, 'ziEG')](Math[_0x27d173(0x301, '(0wU')](_0x145f76['SoTcv'](_0x1c609a, 0x1), 0x0), PAGE_LIMIT),
+        _0x5862ba = (_0x3cd1ac?.['trackIds'] ?? [])[_0x27d173(0x266, ')(x3')](_0x15d99a => '' + (_0x15d99a?.['id'] ?? ''))[_0x27d173(0x2b8, '7dS1')](Boolean),
+        _0x2977fe = _0x5862ba[_0x27d173(0x2bc, '4#mE')](_0x20a056, _0x145f76[_0x27d173(0x32f, '73LT')](_0x20a056, PAGE_LIMIT)),
+        _0x421404 = new Map();
+    (_0x3cd1ac?.[_0x27d173(0x316, 'p%21')] ?? [])[_0x27d173(0x384, 'bRP)')](_0x148b66 => {
+        if (_0x145f76['EhQeA'](_0x148b66?.['id'], undefined)) _0x421404['set']('' + _0x148b66['id'], _0x148b66);
+    });
+    const _0x3bf31f = _0x2977fe['filter'](_0x33cac3 => !_0x421404[_0x27d173(0x215, '*tqk')](_0x33cac3));
+    if (_0x145f76[_0x27d173(0x38d, 'E^mi')](_0x3bf31f[_0x27d173(0x381, '#AtH')], 0x0)) {
+        if (_0x145f76[_0x27d173(0x267, '6ogh')](_0x145f76['WxTaD'], 'PFTHO')) {
+            const _0x4b277e = await _0x145f76['bldur'](fetchJson, 'https://music.163.com/api/song/detail?ids=' + _0x145f76['SziXf'](encodeURIComponent, JSON['stringify'](_0x3bf31f)));
+            (_0x4b277e?.[_0x27d173(0x36f, 'uOS0')] ?? _0x4b277e?.[_0x27d173(0x349, '@0(9')] ?? [])[_0x27d173(0x1f2, '#bUh')](_0x26ddae => {
+                const _0x254829 = _0x27d173;
+                if (_0x145f76[_0x254829(0x34f, '83)C')](_0x26ddae?.['id'], undefined)) _0x421404[_0x254829(0x2e8, '9Y9T')]('' + _0x26ddae['id'], _0x26ddae);
+            });
+        } else {
+            const _0x487abd = _0x511fe6[_0x27d173(0x2ea, '9X0U')](new _0x12c16d('\x27' + _0xb03ae4 + _0x27d173(0x2a4, '83)C')));
+            if (!_0x487abd) return '';
+            return _0x487abd[0x1][_0x27d173(0x3b8, 'WR(8')](/&nbsp;/g, '\x20')[_0x27d173(0x29d, '9X0U')](/&amp;/g, '&')[_0x27d173(0x27a, ')(x3')]();
+        }
+    }
+    if (_0x145f76[_0x27d173(0x38a, '(0wU')](_0x2977fe['length'], 0x0)) return _0x2977fe['map'](_0x63ab42 => _0x421404[_0x27d173(0x25d, 'WR(8')](_0x63ab42))[_0x27d173(0x342, 'r7[m')](Boolean);
+    return (_0x3cd1ac?.[_0x27d173(0x397, 'mrNw')] ?? [])[_0x27d173(0x289, 'p%21')](_0x20a056, _0x145f76[_0x27d173(0x370, ')!qe')](_0x20a056, PAGE_LIMIT));
+}
+async function loadAlbumSongs(_0x3a89) {
+    const _0x3d0bff = _0x334d0c,
+        _0x2e1095 = {
+            'XVpbz': function(_0x4133de, _0x5a55e7) {
+                return _0x4133de(_0x5a55e7);
+            }
+        };
+    if (!_0x3a89) return [];
+    const _0x4c318f = await _0x2e1095[_0x3d0bff(0x1fc, '00]y')](fetchJson, _0x3d0bff(0x2d4, '*lUf') + _0x3a89);
+    return _0x4c318f?.[_0x3d0bff(0x2ce, '4#mE')] ?? [];
+}
+async function loadArtistSongs(_0x19c442, _0x1e95ad = 0x1) {
+    const _0x52736d = _0x334d0c,
+        _0x486355 = {
+            'amZgL': function(_0x2f2da5, _0x357be5) {
+                return _0x2f2da5(_0x357be5);
+            },
+            'OkDLs': function(_0x77662d, _0x1740dd) {
+                return _0x77662d * _0x1740dd;
+            },
+            'gBaIA': function(_0x4bafba, _0x5c4269) {
+                return _0x4bafba - _0x5c4269;
+            }
+        };
+    if (!_0x19c442) return [];
+    const _0x53cb9a = await _0x486355[_0x52736d(0x341, 'Ziis')](fetchJson, _0x52736d(0x3b2, 'w#bz') + _0x19c442),
+        _0x32710e = _0x53cb9a?.['songs'] ?? [],
+        _0x5b7d21 = _0x486355[_0x52736d(0x218, '9Y9T')](Math[_0x52736d(0x3c5, 'juYf')](_0x486355[_0x52736d(0x27e, '%U[I')](_0x1e95ad, 0x1), 0x0), PAGE_LIMIT);
+    return _0x32710e[_0x52736d(0x337, 'VYDp')](_0x5b7d21, _0x5b7d21 + PAGE_LIMIT);
+}
+async function loadNewSongs() {
+    const _0x43a891 = _0x334d0c,
+        _0x3ccde0 = {
+            'PzLBA': function(_0x191cf8, _0x59d20c) {
+                return _0x191cf8 === _0x59d20c;
+            },
+            'CuMuu': _0x43a891(0x261, '2PV^'),
+            'lqaaL': _0x43a891(0x2a3, 'Y[Au'),
+            'trxKX': function(_0x4e4d82, _0xb70755, _0x5c7769) {
+                return _0x4e4d82(_0xb70755, _0x5c7769);
+            },
+            'nWorr': _0x43a891(0x305, '8orA')
+        },
+        _0x57d464 = await fetchJson(_0x3ccde0[_0x43a891(0x2de, 'juYf')]),
+        _0x54341d = _0x57d464?.[_0x43a891(0x2f3, 'bRP)')] ?? _0x57d464?.['data']?.[_0x43a891(0x21f, '00]y')] ?? [];
+    return _0x54341d[_0x43a891(0x298, '3CM8')](_0x7a1202 => {
+        const _0x4fb58c = _0x43a891;
+        if (_0x3ccde0['PzLBA'](_0x3ccde0[_0x4fb58c(0x344, 'cw35')], _0x3ccde0[_0x4fb58c(0x2c1, 'WR(8')])) {
+            const _0x38f909 = (_0x5860c9?.['id'] ?? '') + '|' + (_0x2b25f7?.[_0x4fb58c(0x279, '#AtH')] ?? '');
+            if (!_0x47ecfc?.['id'] || _0x7df4c4[_0x4fb58c(0x248, '%U[I')](_0x38f909)) return ![];
+            return _0x42cf67[_0x4fb58c(0x2d1, 'cw35')](_0x38f909), !![];
+        } else {
+            const _0x50f09c = _0x7a1202?.[_0x4fb58c(0x26e, '9kr^')] ?? _0x7a1202,
+                _0x6a97db = _0x50f09c?.['al'] ?? _0x50f09c?.[_0x4fb58c(0x327, 'VYDp')] ?? _0x7a1202?.['album'] ?? {};
+            return _0x3ccde0[_0x4fb58c(0x281, 'Ziis')](mapSong, _0x50f09c, {
+                'cover': _0x7a1202?.['picUrl'] ?? _0x6a97db?.[_0x4fb58c(0x1ea, 'juYf')] ?? ''
+            });
+        }
+    });
+}
+async function loadCategoryPlaylists(_0x37081c, _0x3a56d9 = 0x1) {
+    const _0x77c0bb = _0x334d0c,
+        _0x2350e2 = {
+            'uEkTX': function(_0x54f024, _0x2d9367) {
+                return _0x54f024 * _0x2d9367;
+            },
+            'VXXOq': function(_0xf0fd7f, _0x39d06e) {
+                return _0xf0fd7f - _0x39d06e;
+            },
+            'AZMbz': function(_0x83bd68, _0x25c82e) {
+                return _0x83bd68(_0x25c82e);
+            }
+        },
+        _0x419d70 = _0x2350e2[_0x77c0bb(0x29b, 'h8*w')](Math[_0x77c0bb(0x20a, 'VYDp')](_0x2350e2['VXXOq'](_0x3a56d9, 0x1), 0x0), PAGE_LIMIT),
+        _0x20aac8 = await fetchJson(_0x77c0bb(0x39b, '^Gk7') + _0x2350e2[_0x77c0bb(0x30b, 'Y[Au')](encodeURIComponent, _0x37081c) + _0x77c0bb(0x2cc, '4#mE') + PAGE_LIMIT + _0x77c0bb(0x252, 'ziEG') + _0x419d70);
+    return _0x20aac8?.[_0x77c0bb(0x37f, 'WR(8')] ?? [];
+}
+async function loadRecommendedPlaylists(_0x4fb45b = 0x1) {
+    const _0x34b7a6 = _0x334d0c,
+        _0x45bd17 = {
+            'eWsVv': function(_0x960c2c, _0x3cfdc3) {
+                return _0x960c2c * _0x3cfdc3;
+            },
+            'OBRpq': function(_0x203689, _0xf1ce18) {
+                return _0x203689 - _0xf1ce18;
+            },
+            'tKtTT': function(_0xcd338d, _0x1454b9) {
+                return _0xcd338d(_0x1454b9);
+            }
+        },
+        _0x57730d = _0x45bd17[_0x34b7a6(0x1e8, 'bRP)')](Math[_0x34b7a6(0x340, 'WR(8')](_0x45bd17[_0x34b7a6(0x24a, '00]y')](_0x4fb45b, 0x1), 0x0), PAGE_LIMIT),
+        _0x39468b = await _0x45bd17[_0x34b7a6(0x324, '3CM8')](fetchJson, 'https://music.163.com/api/personalized/playlist?limit=' + PAGE_LIMIT + _0x34b7a6(0x240, 'bRP)') + _0x57730d);
+    return _0x39468b?.[_0x34b7a6(0x24d, '@0(9')] ?? [];
+}
+async function loadToplists(_0x3b3b23 = 0x1, _0x5a8ba0 = '') {
+    const _0x307cd7 = _0x334d0c,
+        _0x45c81b = {
+            'nzCoO': function(_0x4ad433, _0x370a2c) {
+                return _0x4ad433(_0x370a2c);
+            },
+            'BrTHT': _0x307cd7(0x258, ')(x3'),
+            'ZAdLL': function(_0x41244e, _0x16385d, _0x117920) {
+                return _0x41244e(_0x16385d, _0x117920);
+            },
+            'GMAyj': function(_0x38d282, _0x567fbc) {
+                return _0x38d282 === _0x567fbc;
+            },
+            'pUnzn': _0x307cd7(0x302, 'juYf'),
+            'iuUDG': function(_0x1a5cca, _0x5ebafa) {
+                return _0x1a5cca * _0x5ebafa;
+            },
+            'qdhTt': function(_0x50c13f, _0xb09af0) {
+                return _0x50c13f + _0xb09af0;
+            }
+        },
+        _0xcac1ec = await _0x45c81b[_0x307cd7(0x236, '#bUh')](fetchJson, _0x45c81b['BrTHT']),
+        _0x3860e7 = _0xcac1ec?.['data'] ?? [],
+        _0x2c7323 = [];
+    for (const _0x31e205 of _0x3860e7) {
+        const _0x4a922f = _0x31e205?.[_0x307cd7(0x279, '#AtH')] ?? '';
+        for (const _0xf9c03 of _0x31e205?.[_0x307cd7(0x2c9, 'Ziis')] ?? []) {
+            if (!_0xf9c03?.['id'] || _0xf9c03?.[_0x307cd7(0x29e, '4#mE')] !== 'PLAYLIST') continue;
+            _0x2c7323[_0x307cd7(0x246, 'E^mi')]({
+                'id': '' + _0xf9c03['id'],
+                'name': _0xf9c03['name'] ?? '',
+                'cover': _0x45c81b[_0x307cd7(0x292, '!#eU')](coverSize, _0xf9c03[_0x307cd7(0x2a0, '9kr^')] ?? _0xf9c03[_0x307cd7(0x1fa, 'cw35')] ?? _0xf9c03[_0x307cd7(0x277, '00]y')] ?? '', 0x1f4),
+                'artist': {
+                    'id': 'wy',
+                    'name': '' + _0x4a922f + (_0xf9c03['updateFrequency'] ? _0x307cd7(0x2f4, 'h8*w') + _0xf9c03[_0x307cd7(0x359, '9kr^')] : ''),
+                    'cover': ''
+                },
+                'ext': {
+                    'gid': GID['TOPLISTS'],
+                    'id': '' + _0xf9c03['id'],
+                    'type': _0x307cd7(0x310, '2PV^')
+                }
+            });
+        }
+    }
+    if (_0x45c81b['GMAyj'](_0x5a8ba0, _0x45c81b[_0x307cd7(0x2c5, 'uQ4f')])) return _0x2c7323['slice'](0x0, PAGE_LIMIT);
+    const _0x409a3d = _0x45c81b['iuUDG'](Math[_0x307cd7(0x362, '8orA')](_0x3b3b23 - 0x1, 0x0), PAGE_LIMIT);
+    return _0x2c7323['slice'](_0x409a3d, _0x45c81b[_0x307cd7(0x309, 'poh!')](_0x409a3d, PAGE_LIMIT));
+}
+async function loadNewAlbums(_0x2b5d1a = 0x1) {
+    const _0x17b0f2 = _0x334d0c,
+        _0x35aa67 = {
+            'wRDzJ': function(_0x279062, _0x5eac96) {
+                return _0x279062 - _0x5eac96;
+            }
+        },
+        _0x17e5f6 = Math['max'](_0x35aa67[_0x17b0f2(0x224, '2PV^')](_0x2b5d1a, 0x1), 0x0) * PAGE_LIMIT,
+        _0x4a1cfb = await fetchJson(_0x17b0f2(0x3b7, 'bRP)') + PAGE_LIMIT + _0x17b0f2(0x22e, 'Ziis') + _0x17e5f6);
+    return _0x4a1cfb?.['albums'] ?? [];
+}
+async function loadHotArtists(_0x2c5b80 = 0x1) {
+    const _0xc01b62 = _0x334d0c,
+        _0x3013e0 = {
+            'dHyfG': function(_0x296dbd, _0x43cca0) {
+                return _0x296dbd * _0x43cca0;
+            },
+            'IYCGw': function(_0x519d5c, _0x1995be) {
+                return _0x519d5c(_0x1995be);
+            }
+        },
+        _0x596e41 = _0x3013e0['dHyfG'](Math[_0xc01b62(0x21e, 'X!dL')](_0x2c5b80 - 0x1, 0x0), PAGE_LIMIT),
+        _0x50b5e1 = await _0x3013e0[_0xc01b62(0x2c3, 'ziEG')](fetchJson, 'https://music.163.com/api/artist/top?limit=' + PAGE_LIMIT + _0xc01b62(0x2dc, '3CM8') + _0x596e41);
+    return _0x50b5e1?.[_0xc01b62(0x37c, 'Ziis')] ?? [];
+}
+async function loadArtistAlbums(_0x5dfbdd, _0x290e49 = 0x1) {
+    const _0x378010 = _0x334d0c,
+        _0x391a11 = {
+            'HmTKP': function(_0x492390, _0x57c2a6) {
+                return _0x492390 * _0x57c2a6;
+            },
+            'ijvHb': function(_0x4c60f0, _0x35d6b4) {
+                return _0x4c60f0(_0x35d6b4);
+            }
+        };
+    if (!_0x5dfbdd) return [];
+    const _0x14a3f6 = _0x391a11[_0x378010(0x2ab, '9Y9T')](Math['max'](_0x290e49 - 0x1, 0x0), PAGE_LIMIT),
+        _0xf83625 = await _0x391a11[_0x378010(0x1f4, 'Y[Au')](fetchJson, _0x378010(0x1df, '00]y') + _0x5dfbdd + _0x378010(0x284, 'w#bz') + _0x14a3f6 + _0x378010(0x2d3, 'Y[Au') + PAGE_LIMIT);
+    return _0xf83625?.['hotAlbums'] ?? [];
+}
+
+function buildSearchUrl(_0x90771c, _0x3799b6, _0x30702e) {
+    const _0x2abe45 = _0x334d0c,
+        _0xb09b01 = {
+            'QcwkS': function(_0x276ed4, _0x3cd95b) {
+                return _0x276ed4(_0x3cd95b);
+            }
+        },
+        _0x289aef = Math['max'](_0x3799b6 - 0x1, 0x0) * PAGE_LIMIT;
+    return _0x2abe45(0x2c4, 'r7[m') + _0x30702e + _0x2abe45(0x222, '83)C') + _0xb09b01[_0x2abe45(0x205, '*tqk')](encodeURIComponent, _0x90771c) + _0x2abe45(0x336, 'uQ4f') + _0x289aef + _0x2abe45(0x21b, 'rO$D') + PAGE_LIMIT;
+}
+
+function dedupeSongs(_0x28f695) {
+    const _0x4dc772 = new Set();
+    return _0x28f695['filter'](_0x2dc9c9 => {
+        const _0x59e660 = _0x205c,
+            _0x208826 = (_0x2dc9c9?.['id'] ?? '') + '|' + (_0x2dc9c9?.[_0x59e660(0x3c2, '[Zz1')] ?? '');
+        if (!_0x2dc9c9?.['id'] || _0x4dc772['has'](_0x208826)) return ![];
+        return _0x4dc772[_0x59e660(0x32e, '@2&$')](_0x208826), !![];
+    });
+}
+async function searchSongs(_0x182e61, _0x3aa7b4) {
+    const _0x450cd4 = _0x334d0c,
+        _0x426810 = {
+            'RutsG': function(_0x588c8a, _0x4a4f05) {
+                return _0x588c8a - _0x4a4f05;
+            },
+            'lKGKz': function(_0xd355c5, _0x2e6d03) {
+                return _0xd355c5(_0x2e6d03);
+            }
+        },
+        _0x13a564 = Math['max'](_0x426810[_0x450cd4(0x36b, ')!qe')](_0x3aa7b4, 0x1), 0x0) * PAGE_LIMIT,
+        _0x540ea7 = await fetchJson(_0x450cd4(0x2c0, 'Y[Au') + _0x426810[_0x450cd4(0x2d6, 'CDoN')](encodeURIComponent, _0x182e61) + _0x450cd4(0x355, '@2&$') + PAGE_LIMIT + _0x450cd4(0x286, 'Y[Au') + _0x13a564),
+        _0x4c9f61 = _0x540ea7?.['result']?.[_0x450cd4(0x1f3, 'rO$D')] ?? [];
+    return dedupeSongs(_0x4c9f61)[_0x450cd4(0x298, '3CM8')](_0x4784ed => mapSong(_0x4784ed));
+}
+async function searchPlaylists(_0x1c2cfa, _0x4dbf53) {
+    const _0x12d051 = _0x334d0c,
+        _0x4e3367 = {
+            'XqPvn': function(_0x1c6b9a, _0x2929b9) {
+                return _0x1c6b9a(_0x2929b9);
+            },
+            'Gnrvw': function(_0x57cdfc, _0x572515, _0x19d628, _0x486811) {
+                return _0x57cdfc(_0x572515, _0x19d628, _0x486811);
+            }
+        },
+        _0x57c490 = await _0x4e3367[_0x12d051(0x3a7, 'o)MN')](fetchJson, _0x4e3367['Gnrvw'](buildSearchUrl, _0x1c2cfa, _0x4dbf53, 0x3e8));
+    return (_0x57c490?.[_0x12d051(0x32d, 'X!dL')]?.[_0x12d051(0x380, 'poh!')] ?? [])['map'](_0xf11586 => mapPlaylistCard(_0xf11586, GID['SEARCH_PLAYLISTS']));
+}
+async function searchAlbums(_0x5cc584, _0x3dbec9) {
+    const _0x5b16b9 = _0x334d0c,
+        _0xbb3c85 = {
+            'mVwBb': function(_0x27b31f, _0x883f0c, _0x979a12, _0x1aac41) {
+                return _0x27b31f(_0x883f0c, _0x979a12, _0x1aac41);
+            }
+        },
+        _0x4c4ae3 = await fetchJson(_0xbb3c85['mVwBb'](buildSearchUrl, _0x5cc584, _0x3dbec9, 0xa));
+    return (_0x4c4ae3?.[_0x5b16b9(0x2da, '*lUf')]?.['albums'] ?? [])[_0x5b16b9(0x237, '%U[I')](_0x3aefc7 => mapAlbumCard(_0x3aefc7, GID[_0x5b16b9(0x26a, 'cw35')]));
+}
+async function searchArtists(_0x5eb48d, _0xbec23b) {
+    const _0x336271 = _0x334d0c,
+        _0x1bd105 = {
+            'zpWSX': function(_0x35f8d2, _0x17bfc1) {
+                return _0x35f8d2(_0x17bfc1);
+            },
+            'yBcAM': function(_0x535c54, _0x42b9a6, _0x4e694c, _0x427931) {
+                return _0x535c54(_0x42b9a6, _0x4e694c, _0x427931);
+            }
+        },
+        _0x2fbf92 = await _0x1bd105[_0x336271(0x333, 'cw35')](fetchJson, _0x1bd105[_0x336271(0x1eb, '00]y')](buildSearchUrl, _0x5eb48d, _0xbec23b, 0x64));
+    return (_0x2fbf92?.[_0x336271(0x2ed, '3CM8')]?.[_0x336271(0x348, 'E^mi')] ?? [])[_0x336271(0x36e, '9X0U')](_0x25306c => mapArtistCard(_0x25306c));
+}
+async function getConfig() {
+    const _0x126f5b = _0x334d0c,
+        _0x3dd5a6 = {
+            'ezHoF': function(_0x129440, _0x196a28) {
+                return _0x129440(_0x196a28);
+            }
+        };
+    return _0x3dd5a6[_0x126f5b(0x307, 'CDoN')](jsonify, appConfig);
+}
+async function getSongs(_0x2ddd9d) {
+    const _0x1b4451 = _0x334d0c,
+        _0x1fa6a3 = {
+            'ekkoR': _0x1b4451(0x211, '6ogh'),
+            'Wapsp': function(_0x47f9a0, _0x41b566) {
+                return _0x47f9a0(_0x41b566);
+            },
+            'GpYgb': function(_0x2b4b79, _0x5aa071) {
+                return _0x2b4b79 > _0x5aa071;
+            },
+            'Vqnhb': function(_0x45633f, _0x26be22) {
+                return _0x45633f === _0x26be22;
+            },
+            'zjUiS': 'iINDk',
+            'Lgmuy': _0x1b4451(0x213, '7dS1'),
+            'MfXzp': function(_0x4adcd2) {
+                return _0x4adcd2();
+            },
+            'BFgZq': function(_0x43a0a2, _0x45d73f) {
+                return _0x43a0a2 === _0x45d73f;
+            },
+            'MMikb': _0x1b4451(0x326, '8orA'),
+            'yrdXn': 'EvbnG',
+            'LMlhJ': function(_0xf331c2, _0x22e410) {
+                return _0xf331c2 == _0x22e410;
+            },
+            'RVvkK': _0x1b4451(0x282, '9X0U'),
+            'tTMJQ': _0x1b4451(0x31f, 'r7[m'),
+            'ZdXIM': function(_0xbfeef9, _0x1ae1ef, _0x43f59a) {
+                return _0xbfeef9(_0x1ae1ef, _0x43f59a);
+            },
+            'zmZPB': function(_0x412f5d, _0x5a1701) {
+                return _0x412f5d(_0x5a1701);
+            }
+        },
+        {
+            page: _0x207a11,
+            gid: _0x52f783,
+            id: _0x2f32ec
+        } = argsify(_0x2ddd9d),
+        _0x3044f7 = '' + (_0x52f783 ?? '');
+    if (_0x1fa6a3[_0x1b4451(0x393, 'ziEG')](_0x207a11, 0x1) && NO_PAGINATION_GIDS[_0x1b4451(0x38e, 'cw35')](_0x3044f7)) return _0x1fa6a3[_0x1b4451(0x3bc, 'r7[m')](jsonify, {
+        'list': []
+    });
+    let _0x3f7830 = [];
+    if (_0x3044f7 == GID['RECOMMENDED_SONGS']) {
+        if (_0x1fa6a3[_0x1b4451(0x398, '[Zz1')](_0x1fa6a3[_0x1b4451(0x38f, '(0wU')], _0x1fa6a3[_0x1b4451(0x2be, '3CM8')])) return _0x382045[_0x1b4451(0x2eb, 'h8*w')](_0x1fa6a3[_0x1b4451(0x27b, 'Y[Au')], _0x1eea84, _0x58482a), {};
+        else _0x3f7830 = await _0x1fa6a3['MfXzp'](loadNewSongs);
+    }
+    if (PLAYLIST_SONG_GIDS['includes'](_0x3044f7)) {
+        if (_0x1fa6a3[_0x1b4451(0x356, 'poh!')](_0x1fa6a3[_0x1b4451(0x31d, '^Gk7')], _0x1fa6a3['yrdXn'])) {
+            const _0x541adc = _0x2c7d84[_0x1b4451(0x335, 'w#bz')](_0x9e0a51 - 0x1, 0x0) * _0xc01ab1;
+            return 'https://music.163.com/api/search/get/web?type=' + _0x4a4e83 + _0x1b4451(0x21a, '^Gk7') + _0x1fa6a3['Wapsp'](_0x632ccc, _0xc17c9b) + '&offset=' + _0x541adc + '&limit=' + _0x341778;
+        } else {
+            const _0x3281b1 = await loadPlaylistSongs(_0x2f32ec, _0x207a11);
+            _0x3f7830 = _0x3281b1[_0x1b4451(0x2f5, '@2&$')](_0x2a0f67 => mapSong(_0x2a0f67));
+        }
+    }
+    if (_0x1fa6a3[_0x1b4451(0x225, '6ptm')](_0x3044f7, GID['NEW_ALBUMS'])) {
+        const _0x6adf62 = await _0x1fa6a3['Wapsp'](loadAlbumSongs, _0x2f32ec);
+        _0x3f7830 = _0x6adf62[_0x1b4451(0x399, '73LT')](_0x3255ec => mapSong(_0x3255ec));
+    }
+    if (_0x3044f7 == GID[_0x1b4451(0x311, 'Ziis')]) {
+        if (_0x1fa6a3['BFgZq'](_0x1fa6a3[_0x1b4451(0x2e1, '9Y9T')], _0x1fa6a3[_0x1b4451(0x22d, '*tqk')])) return _0x1fa6a3['Wapsp'](_0x181d6d, {
+            'urls': []
+        });
+        else {
+            const _0x53f788 = await _0x1fa6a3[_0x1b4451(0x253, 'poh!')](loadArtistSongs, _0x2f32ec, _0x207a11);
+            _0x3f7830 = _0x53f788[_0x1b4451(0x25c, 'w#bz')](_0x1ad4c4 => mapSong(_0x1ad4c4));
+        }
+    }
+    return _0x1fa6a3[_0x1b4451(0x2c7, '%U[I')](jsonify, {
+        'list': _0x3f7830
+    });
+}
+async function getArtists(_0x107697) {
+    const _0x266a58 = _0x334d0c,
+        _0x57e911 = {
+            'dHIeO': function(_0x49359c, _0x364a3b) {
+                return _0x49359c(_0x364a3b);
+            },
+            'jqmsS': function(_0x4958b8, _0x38d858) {
+                return _0x4958b8 ?? _0x38d858;
+            },
+            'FwOoo': function(_0x5d4333, _0x48d01d) {
+                return _0x5d4333 == _0x48d01d;
+            },
+            'qOUyO': function(_0x4ee81c, _0x331ef3) {
+                return _0x4ee81c(_0x331ef3);
+            }
+        },
+        {
+            page: _0x43e8e8,
+            gid: _0x22f5b2
+        } = _0x57e911[_0x266a58(0x3ae, '(0wU')](argsify, _0x107697),
+        _0x1b3f80 = '' + _0x57e911[_0x266a58(0x38b, 'poh!')](_0x22f5b2, '');
+    let _0xc34b7 = [];
+    return _0x57e911[_0x266a58(0x395, '00]y')](_0x1b3f80, GID[_0x266a58(0x3c0, '3CM8')]) && (_0xc34b7 = (await _0x57e911[_0x266a58(0x1fd, '7dS1')](loadHotArtists, _0x43e8e8))['map'](_0x14221b => mapArtistCard(_0x14221b))), jsonify({
+        'list': _0xc34b7
+    });
+}
+async function getPlaylists(_0x4c07ae) {
+    const _0x4c897d = _0x334d0c,
+        _0x9d80bb = {
+            'YIjBg': function(_0x1cb560, _0x5e435a) {
+                return _0x1cb560 != _0x5e435a;
+            },
+            'gOlff': function(_0x1e02cb, _0x4d4ef2) {
+                return _0x1e02cb(_0x4d4ef2);
+            },
+            'qchrZ': function(_0x3dcf75, _0x33dc36) {
+                return _0x3dcf75 ?? _0x33dc36;
+            },
+            'uDyEO': function(_0x57284c, _0x5583bc) {
+                return _0x57284c == _0x5583bc;
+            },
+            'qYklB': _0x4c897d(0x3ab, '[Zz1'),
+            'SoWob': function(_0x47cf50, _0x43af8d) {
+                return _0x47cf50(_0x43af8d);
+            },
+            'AoMWy': function(_0x42c817, _0x4f6491, _0x3dc1a0) {
+                return _0x42c817(_0x4f6491, _0x3dc1a0);
+            },
+            'wsvxn': function(_0x428e2d, _0x592317) {
+                return _0x428e2d === _0x592317;
+            },
+            'caXev': 'zwtvg'
+        },
+        {
+            page: _0x54daa6,
+            gid: _0x1acee6,
+            from: _0x24c64a
+        } = _0x9d80bb[_0x4c897d(0x2d2, 'uOS0')](argsify, _0x4c07ae),
+        _0x5450ab = '' + _0x9d80bb[_0x4c897d(0x209, '00]y')](_0x1acee6, '');
+    let _0x210521 = [];
+    if (_0x9d80bb[_0x4c897d(0x287, 'X!dL')](_0x5450ab, GID[_0x4c897d(0x22f, 'p%21')])) {
+        if ('zKjCt' !== _0x9d80bb[_0x4c897d(0x328, '%U[I')]) _0x210521 = (await _0x9d80bb[_0x4c897d(0x23f, '00]y')](loadRecommendedPlaylists, _0x54daa6))[_0x4c897d(0x23a, ')!qe')](_0x2426af => mapPlaylistCard(_0x2426af, _0x5450ab));
+        else {
+            if (_0x9d80bb['YIjBg'](_0x324f9c?.['id'], _0x3b21b0)) _0x4fb7bf[_0x4c897d(0x332, 'o)MN')]('' + _0x1b32c9['id'], _0x3633f5);
+        }
+    }
+    const _0x4355a3 = PLAYLIST_CATS[_0x5450ab];
+    return _0x4355a3 && (_0x210521 = (await _0x9d80bb['AoMWy'](loadCategoryPlaylists, _0x4355a3, _0x54daa6))[_0x4c897d(0x339, 'poh!')](_0x53f3b8 => mapPlaylistCard(_0x53f3b8, _0x5450ab))), _0x5450ab == GID[_0x4c897d(0x32a, 'Ziis')] && (_0x9d80bb[_0x4c897d(0x312, '8orA')](_0x9d80bb['caXev'], _0x9d80bb[_0x4c897d(0x33a, '@0(9')]) ? _0x210521 = await loadToplists(_0x54daa6, _0x24c64a) : _0x5d705d += 0x1e), _0x9d80bb[_0x4c897d(0x36c, 'o)MN')](jsonify, {
+        'list': _0x210521
+    });
+}
+async function getAlbums(_0x28489a) {
+    const _0x3ec515 = _0x334d0c,
+        _0x480b76 = {
+            'nPxZy': function(_0x1687a4, _0x3ba62b) {
+                return _0x1687a4 ?? _0x3ba62b;
+            },
+            'uAKtQ': function(_0x495499, _0x5cd211) {
+                return _0x495499 == _0x5cd211;
+            },
+            'yjHww': function(_0x4516ce, _0x5eca0e) {
+                return _0x4516ce(_0x5eca0e);
+            },
+            'tpyvm': function(_0x4bde58, _0x4d5c2d, _0x4b7cde) {
+                return _0x4bde58(_0x4d5c2d, _0x4b7cde);
+            },
+            'zmFzN': function(_0x37285a, _0x33e8cb) {
+                return _0x37285a(_0x33e8cb);
+            }
+        },
+        {
+            page: _0x48bd88,
+            gid: _0x5477a3,
+            id: _0x316e74
+        } = argsify(_0x28489a),
+        _0x372655 = '' + _0x480b76[_0x3ec515(0x208, 'h8*w')](_0x5477a3, '');
+    let _0x47ac13 = [];
+    return _0x480b76[_0x3ec515(0x214, 'X!dL')](_0x372655, GID[_0x3ec515(0x238, 'uQ4f')]) && (_0x47ac13 = (await _0x480b76[_0x3ec515(0x1e2, 'rO$D')](loadNewAlbums, _0x48bd88))['map'](_0x613c8b => mapAlbumCard(_0x613c8b, _0x372655))), _0x480b76[_0x3ec515(0x203, 'cw35')](_0x372655, GID['ARTIST_ALBUMS']) && (_0x47ac13 = (await _0x480b76[_0x3ec515(0x28b, '^Gk7')](loadArtistAlbums, _0x316e74, _0x48bd88))[_0x3ec515(0x36e, '9X0U')](_0x5a1fd => mapAlbumCard(_0x5a1fd, GID['NEW_ALBUMS']))), _0x480b76[_0x3ec515(0x217, '#bUh')](jsonify, {
+        'list': _0x47ac13
+    });
+}
+async function search(_0x13c286) {
+    const _0x3da977 = _0x334d0c,
+        _0xe1493 = {
+            'fEehD': function(_0x59a775, _0xebd395) {
+                return _0x59a775(_0xebd395);
+            },
+            'wUsjr': function(_0x20ca55, _0x31777b) {
+                return _0x20ca55 > _0x31777b;
+            },
+            'LZtAl': function(_0xa5de3e, _0x48d410) {
+                return _0xa5de3e == _0x48d410;
+            },
+            'rHQrB': function(_0x2d5a33, _0x1f1475) {
+                return _0x2d5a33 == _0x1f1475;
+            },
+            'KZgic': _0x3da977(0x35a, '%U[I'),
+            'OyNIw': function(_0x48bc0d, _0x3d035d) {
+                return _0x48bc0d(_0x3d035d);
+            },
+            'qtdcw': function(_0x4fe10d, _0x14a419) {
+                return _0x4fe10d(_0x14a419);
+            },
+            'MSoAx': function(_0x1e6e41, _0xae6157, _0x59a68f) {
+                return _0x1e6e41(_0xae6157, _0x59a68f);
+            },
+            'NOWWW': function(_0x1b364a, _0xe70272) {
+                return _0x1b364a(_0xe70272);
+            }
+        },
+        {
+            text: _0x4a6ebe,
+            page: _0x4d656d,
+            type: _0x56cd95
+        } = _0xe1493['fEehD'](argsify, _0x13c286);
+    if (!_0x4a6ebe || _0xe1493['wUsjr'](_0x4d656d, SEARCH_PAGE_LIMIT)) return jsonify({});
+    if (_0xe1493['LZtAl'](_0x56cd95, 'song')) return jsonify({
+        'list': await searchSongs(_0x4a6ebe, _0x4d656d)
+    });
+    if (_0xe1493[_0x3da977(0x2e3, '83)C')](_0x56cd95, _0xe1493[_0x3da977(0x319, ')(x3')])) return _0xe1493[_0x3da977(0x3af, '(0wU')](jsonify, {
+        'list': await searchPlaylists(_0x4a6ebe, _0x4d656d)
+    });
+    if (_0xe1493[_0x3da977(0x269, '%U[I')](_0x56cd95, _0x3da977(0x1fb, '@2&$'))) return _0xe1493['fEehD'](jsonify, {
+        'list': await searchAlbums(_0x4a6ebe, _0x4d656d)
+    });
+    if (_0xe1493[_0x3da977(0x234, 'E^mi')](_0x56cd95, 'artist')) return _0xe1493[_0x3da977(0x2f0, '7dS1')](jsonify, {
+        'list': await _0xe1493[_0x3da977(0x2e2, '3CM8')](searchArtists, _0x4a6ebe, _0x4d656d)
+    });
+    return _0xe1493[_0x3da977(0x297, 'uOS0')](jsonify, {});
+}
+const QUALITY_BR = {
+        '128k': 0x1f400,
+        '192k': 0x2ee00,
+        '320k': 0x4e200,
+        'flac': 0xf3e58,
+        'flac24': 0xf3e58
+    },
+    NETEASE_COOKIE = ('' + ($config?.['netease_cookie'] ?? $config?.['cookie'] ?? ''))[_0x334d0c(0x206, 'o)MN')](),
+    QUALITY_API = 'https://mcp.nianxinxz.com/share/ceshi/wy.php',
+    QUALITY_LEVELS = {
+        '128k': [_0x334d0c(0x2d7, 'p%21')],
+        '192k': [_0x334d0c(0x2e6, 'juYf'), 'standard'],
+        '320k': ['exhigh', _0x334d0c(0x2db, '3CM8'), _0x334d0c(0x357, '9X0U')],
+        'flac': ['lossless', _0x334d0c(0x273, '9Y9T')],
+        'flac24': [_0x334d0c(0x36a, '*tqk'), _0x334d0c(0x32b, '!#eU'), _0x334d0c(0x280, '[Zz1')],
+        'flac24bit': [_0x334d0c(0x247, 'bRP)'), _0x334d0c(0x3b5, 'rO$D'), _0x334d0c(0x26b, 'r7[m')],
+        'hires': [_0x334d0c(0x239, 'E^mi'), _0x334d0c(0x1de, '83)C'), _0x334d0c(0x350, '^Gk7')],
+        'jymaster': [_0x334d0c(0x3a5, '@0(9'), _0x334d0c(0x325, '*IU8'), _0x334d0c(0x32b, '!#eU')],
+        'standard': ['standard'],
+        'higher': [_0x334d0c(0x20f, '2PV^'), _0x334d0c(0x2cf, 'bRP)')],
+        'exhigh': [_0x334d0c(0x2ad, 'o)MN'), _0x334d0c(0x3a1, '6ogh'), _0x334d0c(0x2fc, '73LT')],
+        'lossless': ['lossless', 'exhigh']
+    },
+    METING_MIRRORS = [_0x334d0c(0x368, '^Gk7'), _0x334d0c(0x2f8, 'juYf')],
+    KUWO_SEARCH = _0x334d0c(0x1e1, 'mrNw'),
+    KUWO_PLAY = _0x334d0c(0x37a, '8orA');
+async function resolveQualityUrl(_0x4ee50d, _0x3edd38) {
+    const _0x5e8bae = _0x334d0c,
+        _0x1d2271 = {
+            'guYsm': 'higher',
+            'YEXjm': _0x5e8bae(0x210, 'cw35'),
+            'aBVho': function(_0x25cd20, _0x3d6909) {
+                return _0x25cd20(_0x3d6909);
+            }
+        },
+        _0x4b7616 = QUALITY_LEVELS['' + (_0x3edd38 ?? '')] ?? ['exhigh', _0x1d2271[_0x5e8bae(0x2ae, 'Ziis')], _0x1d2271[_0x5e8bae(0x242, ')!qe')]];
+    for (const _0x1234d1 of _0x4b7616) {
+        if ('jJYSa' !== _0x5e8bae(0x1ec, '9kr^')) {
+            const _0x385fd7 = await _0x1d2271[_0x5e8bae(0x2d5, ')!qe')](fetchJson, QUALITY_API + '?id=' + _0x4ee50d + _0x5e8bae(0x2a5, 'bHQR') + _0x1234d1),
+                _0x302234 = _0x1d2271[_0x5e8bae(0x229, '*IU8')](toHttps, _0x385fd7?.[_0x5e8bae(0x387, '8orA')] ?? '');
+            if (_0x302234) return _0x302234;
+        } else return {};
+    }
+    return '';
+}
+async function neteaseUrlItem(_0x601e3d, _0x298f97) {
+    const _0x1343e1 = _0x334d0c,
+        _0x46dc8f = {
+            'ytjXE': function(_0x25d11d, _0x544889, _0x31ec7d) {
+                return _0x25d11d(_0x544889, _0x31ec7d);
+            }
+        },
+        _0xb09363 = encodeURIComponent('[' + _0x601e3d + ']'),
+        _0x2e4e56 = NETEASE_COOKIE ? {
+            'Cookie': NETEASE_COOKIE
+        } : {},
+        _0x3f8269 = await _0x46dc8f[_0x1343e1(0x244, '4#mE')](fetchJson, _0x1343e1(0x1e9, '@0(9') + _0xb09363 + '&br=' + _0x298f97, _0x2e4e56);
+    return (_0x3f8269?.['data'] ?? [])[0x0] ?? null;
+}
+async function neteaseSongMeta(_0x3aca12) {
+    const _0xd89336 = _0x334d0c,
+        _0x2180b9 = {
+            'TPSzE': function(_0x513fc1, _0x2cb1d7) {
+                return _0x513fc1(_0x2cb1d7);
+            },
+            'ihBwl': function(_0x37004c, _0x4b7063) {
+                return _0x37004c / _0x4b7063;
+            },
+            'BbhEv': function(_0xfdf306, _0x12a9a1) {
+                return _0xfdf306 === _0x12a9a1;
+            }
+        },
+        _0x3c1c81 = await _0x2180b9['TPSzE'](fetchJson, _0xd89336(0x25a, '7dS1') + _0x2180b9['TPSzE'](encodeURIComponent, '[' + _0x3aca12 + ']')),
+        _0x58be42 = (_0x3c1c81?.['songs'] ?? [])[0x0];
+    if (!_0x58be42) return null;
+    return {
+        'name': _0x58be42[_0xd89336(0x3ba, 'mrNw')] ?? '',
+        'singer': _0x2180b9['TPSzE'](artistNameOf, _0x58be42),
+        'duration': Math[_0xd89336(0x392, 'WR(8')](_0x2180b9['ihBwl'](_0x58be42['dt'] ?? _0x58be42[_0xd89336(0x34c, 'Y[Au')] ?? 0x0, 0x3e8)),
+        'fee': _0x58be42[_0xd89336(0x31e, 'bRP)')] ?? 0x0,
+        'st': _0x2180b9[_0xd89336(0x221, '6ogh')](typeof _0x58be42['st'], _0xd89336(0x256, ')!qe')) ? _0x58be42['st'] : 0x0
+    };
+}
+
+function kuwoField(_0x42aea8, _0x55fd0d) {
+    const _0x3038d3 = _0x334d0c,
+        _0x7595c5 = _0x42aea8[_0x3038d3(0x320, '(0wU')](new RegExp('\x27' + _0x55fd0d + _0x3038d3(0x33e, 'Y[Au')));
+    if (!_0x7595c5) return '';
+    return _0x7595c5[0x1]['replace'](/&nbsp;/g, '\x20')['replace'](/&amp;/g, '&')[_0x3038d3(0x304, '#AtH')]();
+}
+
+function parseKuwoSongs(_0xa14910) {
+    const _0x3df196 = _0x334d0c,
+        _0x2a0043 = {
+            'BHVFN': function(_0x7e0eda, _0x36ef9c, _0x1e262b) {
+                return _0x7e0eda(_0x36ef9c, _0x1e262b);
+            },
+            'qSwqD': 'SONGNAME',
+            'cIvXj': _0x3df196(0x313, 'CDoN'),
+            'AzDul': 'ARTIST',
+            'hnSyR': function(_0x3696c3, _0x1f770f) {
+                return _0x3696c3(_0x1f770f);
+            },
+            'LkAln': _0x3df196(0x3b0, '9kr^')
+        },
+        _0x453da6 = '' + (_0xa14910 ?? ''),
+        _0x2b13d5 = [];
+    return _0x453da6[_0x3df196(0x202, '^Gk7')](_0x2a0043['LkAln'])[_0x3df196(0x259, '9kr^')](0x1)[_0x3df196(0x2b9, '7dS1')](_0x391fb8 => {
+        const _0x5ae94b = _0x3df196,
+            _0x3427e6 = _0x391fb8['match'](/'DC_TARGETID':'(\d+)'/);
+        if (!_0x3427e6) return;
+        const _0x5bca38 = _0x391fb8['match'](/'DURATION':'(\d+)'/);
+        _0x2b13d5[_0x5ae94b(0x2f1, 'bHQR')]({
+            'rid': _0x3427e6[0x1],
+            'name': _0x2a0043[_0x5ae94b(0x2ee, 'Ziis')](kuwoField, _0x391fb8, _0x2a0043[_0x5ae94b(0x294, '7dS1')]) || _0x2a0043[_0x5ae94b(0x317, '#bUh')](kuwoField, _0x391fb8, _0x2a0043[_0x5ae94b(0x28a, '@0(9')]),
+            'artist': kuwoField(_0x391fb8, _0x2a0043[_0x5ae94b(0x255, 'poh!')]),
+            'duration': _0x5bca38 ? _0x2a0043[_0x5ae94b(0x257, ')(x3')](parseInt, _0x5bca38[0x1]) : 0x0
+        });
+    }), _0x2b13d5;
+}
+
+function normalizeKey(_0x1da032) {
+    const _0x1da16a = _0x334d0c,
+        _0x4c489f = {
+            'rHxpx': function(_0x1a863b, _0x2c9303) {
+                return _0x1a863b ?? _0x2c9303;
+            }
+        };
+    return ('' + _0x4c489f['rHxpx'](_0x1da032, ''))[_0x1da16a(0x271, '!#eU')]()[_0x1da16a(0x2f6, '73LT')](/[（(][^)）]*[)）]/g, '')[_0x1da16a(0x1ef, ')!qe')](/[【\[][^】\]]*[】\]]/g, '')['replace'](/[\s\-_·・.,'"‘’“”|/&+]/g, '');
+}
+
+function scoreKuwoItem(_0x599dd9, _0x410723) {
+    const _0x421f29 = _0x334d0c,
+        _0x122302 = {
+            'PALeb': function(_0x5d7794, _0x326484) {
+                return _0x5d7794(_0x326484);
+            },
+            'VxrpM': function(_0x378fcc, _0x2c7a84) {
+                return _0x378fcc || _0x2c7a84;
+            },
+            'jMvAd': function(_0x3dd3f3, _0x610caf) {
+                return _0x3dd3f3 && _0x610caf;
+            },
+            'LeWKh': function(_0x50c966, _0x2f0d9c) {
+                return _0x50c966 - _0x2f0d9c;
+            },
+            'bGzlN': function(_0x5369ac, _0x557ab9) {
+                return _0x5369ac <= _0x557ab9;
+            }
+        },
+        _0x3a33f6 = normalizeKey(_0x410723[_0x421f29(0x2f7, '8orA')]),
+        _0xdfe311 = _0x122302['PALeb'](normalizeKey, _0x599dd9[_0x421f29(0x228, '00]y')]);
+    if (_0x122302[_0x421f29(0x260, '7dS1')](!_0x3a33f6, !_0xdfe311)) return -0x3e7;
+    let _0x5c5d7c = 0x0;
+    if (_0xdfe311 === _0x3a33f6) _0x5c5d7c += 0x3c;
+    else {
+        if (_0xdfe311[_0x421f29(0x1e3, '7dS1')](_0x3a33f6) || _0x3a33f6[_0x421f29(0x303, 'juYf')](_0xdfe311)) _0x5c5d7c += 0x28;
+        else {
+            if (_0xdfe311[_0x421f29(0x30c, 'WR(8')](_0x3a33f6) || _0x3a33f6['includes'](_0xdfe311)) _0x5c5d7c += 0x1e;
+            else return -0x3e7;
+        }
+    }
+    if (/(伴奏|ktv|纯音乐|instrumental)/i [_0x421f29(0x274, '9Y9T')](_0x599dd9[_0x421f29(0x27f, '*IU8')])) _0x5c5d7c -= 0x64;
+    else {
+        if (/(cover|翻唱)/i [_0x421f29(0x24c, 'r7[m')](_0x599dd9[_0x421f29(0x228, '00]y')])) _0x5c5d7c -= 0x28;
+        else {
+            if (/(dj|remix|live|现场|片段|抖音|铃声)/i [_0x421f29(0x2c8, '*tqk')](_0x599dd9['name'])) _0x5c5d7c -= 0x1e;
+        }
+    }
+    const _0x2480bb = normalizeKey(_0x410723[_0x421f29(0x268, 'WR(8')]),
+        _0x2723cc = _0x122302[_0x421f29(0x295, 'WR(8')](normalizeKey, _0x599dd9['artist']);
+    _0x122302[_0x421f29(0x38c, '@2&$')](_0x2480bb, _0x2723cc) && (_0x2723cc[_0x421f29(0x200, '9Y9T')](_0x2480bb) || _0x2480bb[_0x421f29(0x36d, 'p%21')](_0x2723cc)) && (_0x5c5d7c += 0x1e);
+    if (_0x410723[_0x421f29(0x3ac, '[Zz1')] && _0x599dd9[_0x421f29(0x235, '3CM8')]) {
+        const _0x382536 = Math[_0x421f29(0x2cb, '%U[I')](_0x122302[_0x421f29(0x1f0, 'wQSI')](_0x410723['duration'], _0x599dd9['duration']));
+        if (_0x122302[_0x421f29(0x3a0, '4#mE')](_0x382536, 0x3)) _0x5c5d7c += 0x28;
+        else {
+            if (_0x122302['bGzlN'](_0x382536, 0x8)) _0x5c5d7c += 0xf;
+            else {
+                if (_0x382536 > 0x1e) _0x5c5d7c -= 0x14;
+            }
+        }
+    }
+    return _0x5c5d7c;
+}
+async function kuwoUrl(_0x7fd2cd) {
+    const _0x3cc818 = _0x334d0c,
+        _0x10ef61 = {
+            'jhZVJ': function(_0x537b9f, _0x22170a) {
+                return _0x537b9f(_0x22170a);
+            },
+            'vxxiU': _0x3cc818(0x34e, '@2&$'),
+            'UjJjZ': function(_0x4d4f1d, _0x34ad54) {
+                return _0x4d4f1d(_0x34ad54);
+            },
+            'OtwXR': function(_0x38f4a7, _0x226756) {
+                return _0x38f4a7 === _0x226756;
+            },
+            'pebSi': function(_0x38b3c6, _0x190c8f) {
+                return _0x38b3c6 ?? _0x190c8f;
+            },
+            'xpnOJ': function(_0x53413b, _0x864582) {
+                return _0x53413b(_0x864582);
+            }
+        };
+    if (!_0x7fd2cd?.[_0x3cc818(0x361, '2PV^')]) return '';
+    const _0x12d9b0 = _0x10ef61[_0x3cc818(0x1f9, 'X!dL')](encodeURIComponent, (_0x7fd2cd[_0x3cc818(0x2e5, 'cw35')] + '\x20' + _0x7fd2cd[_0x3cc818(0x27c, '83)C')])[_0x3cc818(0x2d0, ')!qe')]()),
+        {
+            data: _0x3e5f7d
+        } = await $fetch['get']('' + KUWO_SEARCH + _0x12d9b0, {
+            'headers': {
+                ...headers,
+                'Referer': _0x10ef61[_0x3cc818(0x330, '^Gk7')]
+            }
+        }),
+        _0xd7acfd = _0x10ef61[_0x3cc818(0x283, 'ziEG')](parseKuwoSongs, _0x10ef61['OtwXR'](typeof _0x3e5f7d, _0x3cc818(0x3a3, '!#eU')) ? _0x3e5f7d : '' + _0x10ef61[_0x3cc818(0x1ee, 'VYDp')](_0x3e5f7d, ''));
+    let _0x3c3e18 = null,
+        _0x1c0e2e = 0x3c;
+    _0xd7acfd[_0x3cc818(0x369, 'Y[Au')](_0x335844 => {
+        const _0x57716c = scoreKuwoItem(_0x335844, _0x7fd2cd);
+        _0x57716c > _0x1c0e2e && (_0x3c3e18 = _0x335844, _0x1c0e2e = _0x57716c);
+    });
+    if (!_0x3c3e18) return '';
+    const {
+        data: _0x588123
+    } = await $fetch[_0x3cc818(0x366, '[Zz1')]('' + KUWO_PLAY + _0x3c3e18[_0x3cc818(0x2f2, '73LT')], {
+        'headers': {
+            ...headers,
+            'Referer': _0x10ef61[_0x3cc818(0x20e, '*lUf')]
+        }
+    }), _0xd222d3 = ('' + _0x10ef61['pebSi'](_0x588123, ''))[_0x3cc818(0x201, '9kr^')]();
+    return /^https?:\/\// ['test'](_0xd222d3) ? _0x10ef61['xpnOJ'](toHttps, _0xd222d3) : '';
+}
+async function getSongInfo(_0x56ba96) {
+    const _0x21edf8 = _0x334d0c,
+        _0x2fae9a = {
+            'ceUxn': _0x21edf8(0x378, '73LT'),
+            'rZsWp': function(_0x45bc79, _0x310a31) {
+                return _0x45bc79(_0x310a31);
+            },
+            'EirPi': function(_0x46edff, _0xf1c521) {
+                return _0x46edff(_0xf1c521);
+            },
+            'otkJq': function(_0x55f220, _0x44d0a7) {
+                return _0x55f220 || _0x44d0a7;
+            },
+            'Hhpwf': function(_0x3bcc5c, _0x11dc47) {
+                return _0x3bcc5c ?? _0x11dc47;
+            },
+            'DlHGq': function(_0x463a55, _0x39677d, _0x2103ef) {
+                return _0x463a55(_0x39677d, _0x2103ef);
+            },
+            'ADgyK': function(_0x4a450e, _0x146de9, _0x61cb5e) {
+                return _0x4a450e(_0x146de9, _0x61cb5e);
+            },
+            'DhOfS': function(_0x22e5cc, _0x549490) {
+                return _0x22e5cc(_0x549490);
+            },
+            'CBJQe': function(_0x48dd88, _0x1a910f) {
+                return _0x48dd88 < _0x1a910f;
+            },
+            'ZpLxy': function(_0x2c6b8e, _0xfeaffe) {
+                return _0x2c6b8e && _0xfeaffe;
+            },
+            'mtfWz': function(_0x2a4158, _0x18a5c1) {
+                return _0x2a4158 === _0x18a5c1;
+            },
+            'oCCfY': 'elKQj',
+            'evdeD': function(_0x96ba7c, _0x3fc49d) {
+                return _0x96ba7c(_0x3fc49d);
+            },
+            'LJulV': function(_0x49c17c, _0x3b8e11) {
+                return _0x49c17c !== _0x3b8e11;
+            },
+            'tafjb': 'DjlPH',
+            'UQCaZ': function(_0x56ac41, _0x4b5188) {
+                return _0x56ac41(_0x4b5188);
+            }
+        },
+        {
+            source: _0x15ecca,
+            id: _0xae2994,
+            songmid: _0x567d99,
+            rid: _0x43b214,
+            hash: _0x2bb3ed,
+            copyrightId: _0x4ab807,
+            quality: _0x3833a3
+        } = _0x2fae9a[_0x21edf8(0x3b4, '*IU8')](argsify, _0x56ba96);
+    if (!_0x15ecca) return _0x2fae9a['EirPi'](jsonify, {
+        'urls': []
+    });
+    const _0x457eed = _0x2fae9a[_0x21edf8(0x315, ')!qe')](_0xae2994, _0x567d99) || _0x43b214 || _0x2bb3ed || _0x4ab807 || '';
+    if (!_0x457eed) return jsonify({
+        'urls': []
+    });
+    const _0x47d86f = QUALITY_BR['' + _0x2fae9a[_0x21edf8(0x365, '9kr^')](_0x3833a3, '')] ?? 0x4e200;
+    try {
+        const _0x4c2052 = await _0x2fae9a[_0x21edf8(0x343, 'poh!')](resolveQualityUrl, _0x457eed, _0x3833a3);
+        if (_0x4c2052) return jsonify({
+            'urls': [_0x4c2052]
+        });
+        const _0x2f10ba = await _0x2fae9a[_0x21edf8(0x29f, '@0(9')](neteaseUrlItem, _0x457eed, _0x47d86f),
+            _0x5ef693 = _0x2fae9a[_0x21edf8(0x25e, 'uOS0')](toHttps, _0x2f10ba?.[_0x21edf8(0x354, 'bRP)')] ?? ''),
+            _0x10541c = _0x5ef693 && !_0x2f10ba?.[_0x21edf8(0x2c6, ')!qe')] ? _0x5ef693 : '',
+            _0x21f16e = await _0x2fae9a[_0x21edf8(0x3b9, '!#eU')](neteaseSongMeta, _0x457eed),
+            _0x5c379c = _0x2fae9a['CBJQe'](_0x21f16e?.['st'] ?? 0x0, 0x0),
+            _0x5f08c3 = _0x2fae9a[_0x21edf8(0x288, '*lUf')](!!_0x21f16e, !_0x5ef693) && _0x2fae9a[_0x21edf8(0x352, 'w#bz')](_0x21f16e[_0x21edf8(0x1f7, 'Ziis')] ?? 0x0, 0x0),
+            _0x41eef2 = [];
+        if (_0x5c379c || _0x5f08c3) {
+            if (_0x21f16e) {
+                if (_0x2fae9a['oCCfY'] === _0x2fae9a[_0x21edf8(0x377, '*lUf')]) {
+                    const _0x43c4fb = await _0x2fae9a[_0x21edf8(0x374, '7dS1')](kuwoUrl, _0x21f16e);
+                    if (_0x43c4fb) _0x41eef2[_0x21edf8(0x3a4, '^Gk7')](_0x43c4fb);
+                } else {
+                    const _0x3ac278 = new _0x22ecd5();
+                    return _0x4bbee1['filter'](_0x14eb13 => {
+                        const _0x295676 = _0x21edf8,
+                            _0x4af3de = (_0x14eb13?.['id'] ?? '') + '|' + (_0x14eb13?.[_0x295676(0x385, '9Y9T')] ?? '');
+                        if (!_0x14eb13?.['id'] || _0x3ac278[_0x295676(0x321, 'WR(8')](_0x4af3de)) return ![];
+                        return _0x3ac278[_0x295676(0x383, '9X0U')](_0x4af3de), !![];
+                    });
+                }
+            }
+        } else {
+            METING_MIRRORS[_0x21edf8(0x26c, '4#mE')](_0x1c8f84 => _0x41eef2[_0x21edf8(0x2ba, 'mrNw')]('' + _0x1c8f84 + _0x457eed));
+            if (_0x5ef693) _0x41eef2[_0x21edf8(0x2ba, 'mrNw')](_0x2fae9a[_0x21edf8(0x250, 'bHQR')](_0x10541c, _0x5ef693));
+        }
+        return _0x2fae9a[_0x21edf8(0x2b7, 'VYDp')](jsonify, {
+            'urls': _0x41eef2
+        });
+    } catch (_0x152353) {
+        if (_0x2fae9a[_0x21edf8(0x207, ')(x3')](_0x21edf8(0x31c, 'bHQR'), _0x2fae9a[_0x21edf8(0x334, 'Y[Au')])) return console[_0x21edf8(0x296, '*lUf')](_0x21edf8(0x39f, '#bUh'), _0x457eed, _0x152353), _0x2fae9a[_0x21edf8(0x30e, '83)C')](jsonify, {
+            'urls': []
+        });
+        else {
+            if (!_0x331b2f) return '';
+            return ('' + _0x8e9c9a)['replace'](/^http:\/\//, _0x2fae9a['ceUxn']);
+        }
+    }
+}
+var version_ = 'jsjiami.com.v7';
